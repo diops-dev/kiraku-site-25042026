@@ -1,0 +1,1305 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Séminaires Entreprise Japonais — Team building | KIRAKU 喜楽</title>
+    <meta name="description" content="Organisez un séminaire ou team building sur le thème du Japon avec KIRAKU : ateliers culturels, cuisine, calligraphie pour vos équipes.">
+    <meta name="keywords" content="séminaire entreprise Japon, team building japonais, atelier entreprise, KIRAKU entreprise">
+    <link rel="canonical" href="https://assokiraku.fr/entreprise/">
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Séminaires Entreprise Japonais — Team building | KIRAKU 喜楽">
+    <meta property="og:description" content="Organisez un séminaire ou team building sur le thème du Japon avec KIRAKU : ateliers culturels, cuisine, calligraphie pour vos équipes.">
+    <meta property="og:url" content="https://assokiraku.fr/entreprise/">
+    <meta property="og:image" content="https://assokiraku.fr/hero-minka.jpg">
+    <meta property="og:site_name" content="KIRAKU 喜楽">
+    <meta property="og:locale" content="fr_FR">
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Séminaires Entreprise Japonais — Team building | KIRAKU 喜楽">
+    <meta name="twitter:description" content="Organisez un séminaire ou team building sur le thème du Japon avec KIRAKU : ateliers culturels, cuisine, calligraphie pour vos équipes.">
+    <meta name="twitter:image" content="https://assokiraku.fr/hero-minka.jpg">
+    <link rel="icon" type="image/x-icon" href="../favicon.ico">
+    <link rel="icon" type="image/png" sizes="32x32" href="../favicon-32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="../favicon-16.png">
+    <link rel="apple-touch-icon" href="../logo-kiraku-transparent.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700;900&display=swap" rel="stylesheet">
+    <style>
+        /* ═══════════════════════════════════════
+           RESET & BASE
+           ═══════════════════════════════════════ */
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+        :root {
+            --navy: #1A3B61;
+            --navy-dark: #142E4C;
+            --red: #BC002D;
+            --red-hover: #A00027;
+            --brown: #9C6B51;
+            --brown-light: #B07D65;
+            --grey-light: #F7F7F7;
+            --white: #FFFFFF;
+            --text-dark: #2C2C2C;
+            --text-muted: #6B7280;
+            --text-light: #D1D5DB;
+            --shadow-sm: 0 1px 3px rgba(0,0,0,0.08);
+            --shadow-md: 0 4px 16px rgba(0,0,0,0.10);
+            --shadow-lg: 0 8px 32px rgba(0,0,0,0.12);
+            --radius: 8px;
+            --radius-lg: 16px;
+            --transition: 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        html { scroll-behavior: smooth; font-size: 16px; }
+
+        body {
+            font-family: 'Lato', -apple-system, BlinkMacSystemFont, sans-serif;
+            color: var(--text-dark);
+            background: var(--white);
+            line-height: 1.7;
+            -webkit-font-smoothing: antialiased;
+            overflow-x: hidden;
+        }
+
+        img { max-width: 100%; height: auto; display: block; }
+        a { text-decoration: none; color: inherit; transition: color var(--transition); }
+
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        h1, h2, h3, h4 { line-height: 1.2; }
+
+        .section-label {
+            font-size: 0.8rem;
+            font-weight: 700;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            margin-bottom: 12px;
+        }
+
+        .section-title {
+            font-size: clamp(1.8rem, 4vw, 2.6rem);
+            font-weight: 900;
+            margin-bottom: 20px;
+        }
+
+        .section-subtitle {
+            font-size: 1.05rem;
+            font-weight: 300;
+            line-height: 1.8;
+            max-width: 640px;
+        }
+
+        /* ═══════════════════════════════════════
+           BUTTONS
+           ═══════════════════════════════════════ */
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            font-family: 'Lato', sans-serif;
+            font-weight: 700;
+            font-size: 0.95rem;
+            letter-spacing: 0.5px;
+            padding: 14px 32px;
+            border-radius: 50px;
+            border: 2px solid transparent;
+            cursor: pointer;
+            transition: all var(--transition);
+            text-align: center;
+        }
+
+        .btn-red {
+            background: var(--red);
+            color: var(--white);
+            border-color: var(--red);
+        }
+        .btn-red:hover {
+            background: var(--red-hover);
+            border-color: var(--red-hover);
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(188, 0, 45, 0.3);
+        }
+
+        .btn-ghost-white {
+            background: transparent;
+            color: var(--white);
+            border-color: rgba(255,255,255,0.5);
+        }
+        .btn-ghost-white:hover {
+            background: rgba(255,255,255,0.1);
+            border-color: var(--white);
+        }
+
+        .btn-ghost-navy {
+            background: transparent;
+            color: var(--navy);
+            border-color: var(--navy);
+        }
+        .btn-ghost-navy:hover {
+            background: var(--navy);
+            color: var(--white);
+        }
+
+        .btn-white {
+            background: var(--white);
+            color: var(--navy);
+            border-color: var(--white);
+        }
+        .btn-white:hover {
+            background: var(--grey-light);
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+        }
+
+        /* ═══════════════════════════════════════
+           HEADER / NAVIGATION
+           ═══════════════════════════════════════ */
+        .header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            z-index: 1000;
+            background: var(--navy);
+            box-shadow: 0 2px 12px rgba(0,0,0,0.2);
+            transition: background var(--transition);
+        }
+
+        .header-inner {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            height: 72px;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .logo img { height: 48px; width: auto; }
+
+        .logo-text {
+            color: var(--white);
+            font-size: 1.3rem;
+            font-weight: 900;
+            letter-spacing: 3px;
+        }
+
+        .nav { display: flex; align-items: center; gap: 8px; }
+
+        .nav-link {
+            color: rgba(255,255,255,0.8);
+            font-size: 0.9rem;
+            font-weight: 600;
+            padding: 8px 18px;
+            border-radius: 6px;
+            transition: all var(--transition);
+            letter-spacing: 0.3px;
+        }
+        .nav-link:hover { color: var(--white); background: rgba(255,255,255,0.08); }
+        .nav-link.active { color: var(--white); background: rgba(255,255,255,0.12); }
+
+        .nav .btn-red { padding: 10px 24px; font-size: 0.85rem; }
+
+        .mobile-toggle {
+            display: none;
+            background: none;
+            border: none;
+            cursor: pointer;
+            padding: 8px;
+        }
+        .mobile-toggle span {
+            display: block;
+            width: 24px;
+            height: 2px;
+            background: var(--white);
+            margin: 6px 0;
+            transition: all var(--transition);
+            border-radius: 2px;
+        }
+
+        /* ═══════════════════════════════════════
+           PAGE HERO
+           ═══════════════════════════════════════ */
+        .page-hero {
+            background: var(--navy);
+            padding-top: 72px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .page-hero::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(to bottom, rgba(26,59,97,0.7) 0%, rgba(26,59,97,0.85) 100%);
+            pointer-events: none;
+            z-index: 1;
+        }
+
+        .page-hero-img {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: center 30%;
+        }
+
+        .page-hero-inner {
+            position: relative;
+            z-index: 2;
+            padding: 80px 0 100px;
+            text-align: center;
+            color: var(--white);
+        }
+
+        .page-hero .hero-label {
+            display: inline-block;
+            font-size: 0.75rem;
+            font-weight: 700;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            color: rgba(255,255,255,0.7);
+            margin-bottom: 20px;
+            padding: 6px 16px;
+            border: 1px solid rgba(255,255,255,0.25);
+            border-radius: 50px;
+        }
+
+        .page-hero h1 {
+            font-size: clamp(2rem, 5vw, 3.2rem);
+            font-weight: 900;
+            line-height: 1.15;
+            margin-bottom: 24px;
+        }
+
+        .page-hero h1 em {
+            font-style: normal;
+            color: rgba(255,255,255,0.5);
+            font-weight: 300;
+            font-size: 0.5em;
+            display: block;
+            margin-top: 8px;
+        }
+
+        .page-hero p {
+            font-size: 1.1rem;
+            font-weight: 300;
+            line-height: 1.8;
+            color: rgba(255,255,255,0.8);
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        /* ═══════════════════════════════════════
+           INTRO SECTION
+           ═══════════════════════════════════════ */
+        .intro-section {
+            padding: 100px 0 60px;
+            text-align: center;
+        }
+
+        .intro-section .section-label { color: var(--red); }
+        .intro-section .section-title { color: var(--navy); }
+        .intro-section .section-subtitle {
+            margin: 0 auto;
+            color: var(--text-muted);
+        }
+
+        /* ═══════════════════════════════════════
+           SEMINAIRE CARDS
+           ═══════════════════════════════════════ */
+        .seminaires-section {
+            padding: 40px 0 100px;
+        }
+
+        .seminaires-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 32px;
+            align-items: stretch;
+        }
+
+        .seminaire-card {
+            background: var(--white);
+            border: 1px solid #E5E7EB;
+            border-radius: var(--radius-lg);
+            padding: 0;
+            transition: all var(--transition);
+            position: relative;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .seminaire-card:hover {
+            transform: translateY(-8px);
+            box-shadow: var(--shadow-lg);
+            border-color: transparent;
+        }
+
+        .seminaire-card-header {
+            padding: 40px 32px 32px;
+            text-align: center;
+            position: relative;
+        }
+
+        .seminaire-icon {
+            font-size: 2.4rem;
+            margin-bottom: 16px;
+        }
+
+        .seminaire-card-header h3 {
+            font-size: 1.3rem;
+            font-weight: 900;
+            color: var(--navy);
+            margin-bottom: 4px;
+        }
+
+        .seminaire-card-header .seminaire-type {
+            font-size: 0.85rem;
+            font-weight: 300;
+            color: var(--text-muted);
+        }
+
+        .seminaire-meta {
+            display: flex;
+            justify-content: center;
+            gap: 24px;
+            padding: 20px 32px;
+            border-top: 1px solid #F0F0F0;
+            border-bottom: 1px solid #F0F0F0;
+        }
+
+        .meta-item {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 0.85rem;
+            color: var(--text-muted);
+            font-weight: 600;
+        }
+
+        .meta-item svg {
+            width: 16px;
+            height: 16px;
+            stroke: var(--red);
+        }
+
+        .seminaire-card-body {
+            padding: 28px 32px;
+            flex: 1;
+        }
+
+        .seminaire-card-body p {
+            font-size: 0.95rem;
+            color: var(--text-muted);
+            line-height: 1.8;
+            font-weight: 300;
+            text-align: center;
+        }
+
+        .seminaire-card-footer {
+            padding: 0 32px 36px;
+            text-align: center;
+        }
+
+        .seminaire-card-footer .btn {
+            width: 100%;
+        }
+
+        /* Card accents */
+        .seminaire-card.kitsune .seminaire-card-header { border-top: 4px solid var(--brown); }
+        .seminaire-card.torii .seminaire-card-header { border-top: 4px solid var(--red); }
+        .seminaire-card.kiwami .seminaire-card-header { border-top: 4px solid var(--navy); }
+
+        .seminaire-card.kiwami {
+            background: var(--navy);
+            border-color: var(--navy);
+        }
+
+        .seminaire-card.kiwami .seminaire-card-header h3 { color: var(--white); }
+        .seminaire-card.kiwami .seminaire-card-header .seminaire-type { color: rgba(255,255,255,0.6); }
+        .seminaire-card.kiwami .seminaire-meta {
+            border-color: rgba(255,255,255,0.1);
+        }
+        .seminaire-card.kiwami .meta-item { color: rgba(255,255,255,0.7); }
+        .seminaire-card.kiwami .seminaire-card-body p { color: rgba(255,255,255,0.7); }
+        .seminaire-card.kiwami .seminaire-card-header { border-top: 4px solid var(--red); }
+
+        /* Premium badge */
+        .premium-badge {
+            display: inline-block;
+            font-size: 0.65rem;
+            font-weight: 700;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            color: var(--white);
+            background: var(--red);
+            padding: 4px 14px;
+            border-radius: 50px;
+            margin-bottom: 16px;
+        }
+
+        /* ═══════════════════════════════════════
+           WHY SECTION
+           ═══════════════════════════════════════ */
+        .why-section {
+            padding: 100px 0;
+            background: var(--grey-light);
+        }
+
+        .why-header {
+            text-align: center;
+            margin-bottom: 64px;
+        }
+
+        .why-header .section-label { color: var(--red); }
+        .why-header .section-title { color: var(--navy); }
+        .why-header .section-subtitle {
+            margin: 0 auto;
+            color: var(--text-muted);
+        }
+
+        .why-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 32px;
+        }
+
+        .why-card {
+            text-align: center;
+            padding: 40px 28px;
+        }
+
+        .why-card-icon {
+            width: 64px;
+            height: 64px;
+            margin: 0 auto 24px;
+            background: rgba(26, 59, 97, 0.06);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.6rem;
+        }
+
+        .why-card h3 {
+            font-size: 1.05rem;
+            font-weight: 900;
+            color: var(--navy);
+            margin-bottom: 10px;
+        }
+
+        .why-card p {
+            font-size: 0.9rem;
+            color: var(--text-muted);
+            line-height: 1.7;
+            font-weight: 300;
+        }
+
+        /* ═══════════════════════════════════════
+           CTA SECTION
+           ═══════════════════════════════════════ */
+        .cta-section {
+            padding: 80px 0;
+            background: var(--brown);
+            text-align: center;
+            color: var(--white);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .cta-section::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(135deg, rgba(156,107,81,0.15) 0%, rgba(26,59,97,0.1) 100%);
+            pointer-events: none;
+        }
+
+        .cta-inner {
+            position: relative;
+            z-index: 1;
+        }
+
+        .cta-section .section-label { color: rgba(255,255,255,0.6); }
+        .cta-section .section-title { color: var(--white); margin-bottom: 12px; }
+        .cta-section p {
+            font-size: 1.05rem;
+            color: rgba(255,255,255,0.8);
+            font-weight: 300;
+            max-width: 500px;
+            margin: 0 auto 32px;
+            line-height: 1.8;
+        }
+
+        .cta-contacts {
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            margin-top: 40px;
+            flex-wrap: wrap;
+        }
+
+        .cta-contact-item {
+            font-size: 0.9rem;
+            color: rgba(255,255,255,0.75);
+            font-weight: 300;
+        }
+
+        .cta-contact-item strong {
+            display: block;
+            color: var(--white);
+            font-weight: 700;
+            margin-bottom: 4px;
+        }
+
+        /* ═══════════════════════════════════════
+           DEVIS FORM
+           ═══════════════════════════════════════ */
+        .devis-section {
+            padding: 100px 0;
+            background: var(--white);
+        }
+
+        .devis-header {
+            text-align: center;
+            margin-bottom: 48px;
+        }
+
+        .devis-header .section-label { color: var(--red); }
+        .devis-header .section-title { color: var(--navy); }
+        .devis-header .section-subtitle {
+            margin: 0 auto;
+            color: var(--text-muted);
+        }
+
+        .devis-form {
+            max-width: 640px;
+            margin: 0 auto;
+            background: var(--grey-light);
+            border-radius: var(--radius-lg);
+            padding: 48px 40px;
+            box-shadow: var(--shadow-sm);
+        }
+
+        .form-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        .form-group label {
+            display: block;
+            font-size: 0.85rem;
+            font-weight: 700;
+            color: var(--navy);
+            margin-bottom: 6px;
+            letter-spacing: 0.3px;
+        }
+
+        .form-group input,
+        .form-group select {
+            width: 100%;
+            padding: 12px 16px;
+            border: 1px solid #D1D5DB;
+            border-radius: var(--radius);
+            font-family: 'Lato', sans-serif;
+            font-size: 0.95rem;
+            color: var(--text-dark);
+            background: var(--white);
+            transition: border-color var(--transition), box-shadow var(--transition);
+        }
+
+        .form-group input:focus,
+        .form-group select:focus {
+            outline: none;
+            border-color: var(--navy);
+            box-shadow: 0 0 0 3px rgba(26, 59, 97, 0.1);
+        }
+
+        .form-group input::placeholder {
+            color: var(--text-muted);
+            font-weight: 300;
+        }
+
+        .form-submit {
+            text-align: center;
+            margin-top: 32px;
+        }
+
+        .form-submit .btn { min-width: 260px; }
+
+        .form-success {
+            display: none;
+            text-align: center;
+            padding: 32px;
+        }
+
+        .form-success.show { display: block; }
+
+        .form-success-icon {
+            font-size: 3rem;
+            margin-bottom: 16px;
+        }
+
+        .form-success h3 {
+            font-size: 1.3rem;
+            font-weight: 900;
+            color: var(--navy);
+            margin-bottom: 8px;
+        }
+
+        .form-success p {
+            font-size: 0.95rem;
+            color: var(--text-muted);
+            font-weight: 300;
+        }
+
+        @media (max-width: 768px) {
+            .form-row { grid-template-columns: 1fr; }
+            .devis-form { padding: 32px 24px; }
+        }
+
+        /* ═══════════════════════════════════════
+           FOOTER
+           ═══════════════════════════════════════ */
+        .footer {
+            background: var(--navy-dark);
+            color: rgba(255,255,255,0.6);
+            padding: 64px 0 0;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 1.5fr 1fr 1fr;
+            gap: 48px;
+            padding-bottom: 48px;
+            border-bottom: 1px solid rgba(255,255,255,0.08);
+        }
+
+        .footer-logo {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 20px;
+        }
+
+        .footer-logo img { height: 40px; }
+        .footer-logo-text {
+            color: var(--white);
+            font-size: 1.2rem;
+            font-weight: 900;
+            letter-spacing: 3px;
+        }
+
+        .footer h4 {
+            color: var(--white);
+            font-size: 0.85rem;
+            font-weight: 700;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            margin-bottom: 20px;
+        }
+
+        .footer-links { list-style: none; }
+        .footer-links li { margin-bottom: 10px; }
+        .footer-links a {
+            color: rgba(255,255,255,0.5);
+            font-size: 0.9rem;
+            transition: color var(--transition);
+        }
+        .footer-links a:hover { color: rgba(255,255,255,0.9); }
+
+        .social-links {
+            display: flex;
+            gap: 12px;
+            margin-top: 24px;
+        }
+
+        .social-link {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            border: 1px solid rgba(255,255,255,0.15);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: all var(--transition);
+        }
+        .social-link:hover {
+            background: rgba(255,255,255,0.1);
+            border-color: rgba(255,255,255,0.3);
+        }
+        .social-link svg { width: 18px; height: 18px; }
+
+        .footer-bottom {
+            padding: 24px 0;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            font-size: 0.8rem;
+            color: rgba(255,255,255,0.4);
+        }
+
+        .footer-bottom-links {
+            display: flex;
+            gap: 24px;
+        }
+        .footer-bottom-links a { font-size: 0.8rem; }
+        .footer-bottom-links a:hover { color: rgba(255,255,255,0.7); }
+
+        /* ═══════════════════════════════════════
+           MOBILE RESPONSIVE
+           ═══════════════════════════════════════ */
+        @media (max-width: 1024px) {
+            .seminaires-grid { grid-template-columns: 1fr; max-width: 440px; margin: 0 auto; }
+            .why-grid { grid-template-columns: repeat(2, 1fr); }
+            .footer-grid { grid-template-columns: 1fr 1fr; }
+        }
+
+        @media (max-width: 768px) {
+            .nav { display: none; }
+            .nav.active {
+                display: flex;
+                flex-direction: column;
+                position: fixed;
+                top: 72px;
+                left: 0;
+                right: 0;
+                background: var(--navy);
+                padding: 24px;
+                gap: 8px;
+                box-shadow: 0 8px 24px rgba(0,0,0,0.3);
+                animation: slideDown 0.3s ease;
+            }
+            @keyframes slideDown {
+                from { opacity: 0; transform: translateY(-10px); }
+                to { opacity: 1; transform: translateY(0); }
+            }
+            .nav.active .nav-link {
+                padding: 14px 18px;
+                font-size: 1rem;
+            }
+            .nav.active .btn-red { margin-top: 8px; width: 100%; }
+            .mobile-toggle { display: block; }
+
+            .why-grid { grid-template-columns: 1fr; max-width: 400px; margin: 0 auto; }
+
+            .cta-contacts { flex-direction: column; gap: 20px; }
+
+            .footer-grid { grid-template-columns: 1fr; gap: 40px; }
+            .footer-bottom {
+                flex-direction: column;
+                gap: 12px;
+                text-align: center;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .page-hero h1 { font-size: 1.8rem; }
+        }
+
+        /* ═══════════════════════════════════════
+           ANIMATIONS
+           ═══════════════════════════════════════ */
+        .fade-in {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: opacity 0.7s ease, transform 0.7s ease;
+        }
+
+        .fade-in.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .fade-in-delay-1 { transition-delay: 0.1s; }
+        .fade-in-delay-2 { transition-delay: 0.2s; }
+        .fade-in-delay-3 { transition-delay: 0.3s; }
+        .fade-in-delay-4 { transition-delay: 0.4s; }
+    </style>
+
+    <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "Service",
+  "name": "Séminaires Entreprise — KIRAKU",
+  "description": "Organisez un séminaire ou team building sur le thème du Japon avec KIRAKU : ateliers culturels, cuisine, calligraphie pour vos équipes.",
+  "url": "https://assokiraku.fr/entreprise/",
+  "provider": {
+    "@type": "Organization",
+    "name": "KIRAKU 喜楽",
+    "url": "https://assokiraku.fr"
+  },
+  "serviceType": "Team building culturel japonais"
+}</script>
+</head>
+<body>
+
+    <!-- ════════════════════════════════════════
+         HEADER / NAVIGATION
+         ════════════════════════════════════════ -->
+    <header class="header" id="header">
+        <div class="container header-inner">
+            <a href="/" class="logo">
+                <img src="../logo-kiraku-transparent.png" alt="KIRAKU Logo">
+                <span class="logo-text">KIRAKU</span>
+            </a>
+
+            <button class="mobile-toggle" id="mobileToggle" aria-label="Menu">
+                <span></span><span></span><span></span>
+            </button>
+
+            <nav class="nav" id="mainNav">
+                <a href="/" class="nav-link">Accueil</a>
+                <a href="/cours-ateliers/" class="nav-link">Cours & Ateliers</a>
+                <a href="/entreprise/" class="nav-link active">Entreprise</a>
+                <a href="/#engagement" class="nav-link">Agir</a>
+                <a href="/contact/" class="nav-link">Contact</a>
+                <a href="https://www.helloasso.com/associations/kiraku/formulaires/1" target="_blank" rel="noopener" class="btn btn-red">Faire un Don</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- ════════════════════════════════════════
+         PAGE HERO
+         ════════════════════════════════════════ -->
+    <section class="page-hero">
+        <img src="../seminaire-entreprise-kiraku.jpg" alt="Séminaire entreprise KIRAKU" class="page-hero-img">
+        <div class="container">
+            <div class="page-hero-inner fade-in">
+                <div class="hero-label">Offre Entreprise</div>
+                <h1>S&eacute;minaires KIRAKU<em>La sagesse japonaise au service de vos &eacute;quipes</em></h1>
+                <p>Des exp&eacute;riences immersives qui allient philosophie japonaise, pratique corporelle et r&eacute;flexion manag&eacute;riale pour transformer la dynamique de vos &eacute;quipes.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ════════════════════════════════════════
+         INTRO
+         ════════════════════════════════════════ -->
+    <section class="intro-section">
+        <div class="container fade-in">
+            <div class="section-label">Nos formules</div>
+            <h2 class="section-title">Trois formats, une philosophie</h2>
+            <p class="section-subtitle">Chaque s&eacute;minaire est con&ccedil;u comme un pont entre la sagesse traditionnelle japonaise et les enjeux contemporains de l'entreprise. Conf&eacute;rence, atelier pratique, partage d'exp&eacute;rience.</p>
+        </div>
+    </section>
+
+    <!-- ════════════════════════════════════════
+         SEMINAIRES — 3 CARDS
+         ════════════════════════════════════════ -->
+    <section class="seminaires-section" id="seminaires">
+        <div class="container">
+            <div class="seminaires-grid">
+
+                <!-- TANUKI -->
+                <div class="seminaire-card kitsune fade-in fade-in-delay-1">
+                    <div class="seminaire-card-header">
+                        <div class="seminaire-icon">🦊</div>
+                        <h3>S&eacute;minaire Kitsune</h3>
+                        <div class="seminaire-type">Demi-journ&eacute;e</div>
+                    </div>
+                    <div class="seminaire-meta">
+                        <div class="meta-item">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                            3h30
+                        </div>
+                        <div class="meta-item">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                            15 pers. max.
+                        </div>
+                    </div>
+                    <div class="seminaire-card-body">
+                        <p>Id&eacute;ale pour une premi&egrave;re immersion ou un s&eacute;minaire de lancement. Conf&eacute;rence interactive suivie d'un atelier pratique pour ancrer les apprentissages dans le corps.</p>
+                    </div>
+                    <div class="seminaire-card-footer">
+                        <a href="#devis" class="btn btn-ghost-navy" onclick="document.getElementById('seminaireType').value='Kitsune';document.getElementById('seminaireType').dispatchEvent(new Event('change'));">Demander un devis</a>
+                    </div>
+                </div>
+
+                <!-- TORII -->
+                <div class="seminaire-card torii fade-in fade-in-delay-2">
+                    <div class="seminaire-card-header">
+                        <div class="seminaire-icon">⛩️</div>
+                        <h3>S&eacute;minaire Torii</h3>
+                        <div class="seminaire-type">Journ&eacute;e &Eacute;quipe</div>
+                    </div>
+                    <div class="seminaire-meta">
+                        <div class="meta-item">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                            7h
+                        </div>
+                        <div class="meta-item">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                            15 pers. max.
+                        </div>
+                    </div>
+                    <div class="seminaire-card-body">
+                        <p>La formule compl&egrave;te pour transformer la dynamique d'&eacute;quipe. Une journ&eacute;e de coh&eacute;sion qui m&ecirc;le r&eacute;flexion strat&eacute;gique, pratiques corporelles et moments de partage.</p>
+                    </div>
+                    <div class="seminaire-card-footer">
+                        <a href="#devis" class="btn btn-red" onclick="document.getElementById('seminaireType').value='Torii';document.getElementById('seminaireType').dispatchEvent(new Event('change'));">Demander un devis</a>
+                    </div>
+                </div>
+
+                <!-- KIWAMI -->
+                <div class="seminaire-card kiwami fade-in fade-in-delay-3">
+                    <div class="seminaire-card-header">
+                        <span class="premium-badge">Premium</span>
+                        <div class="seminaire-icon">✨</div>
+                        <h3>S&eacute;minaire Kiwami</h3>
+                        <div class="seminaire-type">Journ&eacute;e Managers</div>
+                    </div>
+                    <div class="seminaire-meta">
+                        <div class="meta-item">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                            7h
+                        </div>
+                        <div class="meta-item">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                            10 managers max.
+                        </div>
+                    </div>
+                    <div class="seminaire-card-body">
+                        <p>Format premium en petit groupe pour les d&eacute;cideurs. Profondeur d'analyse, confidentialit&eacute; des &eacute;changes, impact durable sur le leadership et la vision.</p>
+                    </div>
+                    <div class="seminaire-card-footer">
+                        <a href="#devis" class="btn btn-white" onclick="document.getElementById('seminaireType').value='Kiwami';document.getElementById('seminaireType').dispatchEvent(new Event('change'));">Demander un devis</a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ════════════════════════════════════════
+         FORMULAIRE DEVIS
+         ════════════════════════════════════════ -->
+    <section class="devis-section" id="devis">
+        <div class="container">
+            <div class="devis-header fade-in">
+                <div class="section-label">Demande de devis</div>
+                <h2 class="section-title">Planifiez votre s&eacute;minaire</h2>
+                <p class="section-subtitle">Remplissez ce formulaire et notre &eacute;quipe vous recontactera sous 48h avec une proposition personnalis&eacute;e.</p>
+            </div>
+
+            <div class="devis-form fade-in" id="devisFormContainer">
+                <form id="devisForm" action="https://formsubmit.co/contact@assokiraku.fr" method="POST">
+                    <!-- FormSubmit config -->
+                    <input type="hidden" name="_subject" value="Demande de devis séminaire — Site KIRAKU">
+                    <input type="hidden" name="_captcha" value="false">
+                    <input type="hidden" name="_template" value="table">
+                    <input type="hidden" name="_next" value="https://assokiraku.fr/entreprise/?success=1">
+                    <input type="text" name="_honey" style="display:none">
+                    <div class="form-group">
+                        <label for="raisonSociale">Raison Sociale *</label>
+                        <input type="text" id="raisonSociale" name="raison_sociale" required placeholder="Nom de votre entreprise">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="adresse">Adresse *</label>
+                        <input type="text" id="adresse" name="adresse" required placeholder="Adresse de l'entreprise">
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="codePostal">Code Postal *</label>
+                            <input type="text" id="codePostal" name="code_postal" required placeholder="75001" maxlength="5" pattern="[0-9]{5}">
+                        </div>
+                        <div class="form-group">
+                            <label for="ville">Ville *</label>
+                            <input type="text" id="ville" name="ville" required placeholder="Saisir le code postal" readonly>
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="seminaireType">S&eacute;minaire *</label>
+                            <select id="seminaireType" name="seminaire" required>
+                                <option value="">Choisir un s&eacute;minaire</option>
+                                <option value="Kitsune">🦊 Kitsune — Demi-journ&eacute;e</option>
+                                <option value="Torii">⛩️ Torii — Journ&eacute;e &Eacute;quipe</option>
+                                <option value="Kiwami">✨ Kiwami — Premium</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="nbParticipants">Participants *</label>
+                            <select id="nbParticipants" name="participants" required disabled>
+                                <option value="">S&eacute;lectionner un s&eacute;minaire d'abord</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="contactEmail">Email *</label>
+                        <input type="email" id="contactEmail" name="email" required placeholder="contact@entreprise.fr">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="contactTel">T&eacute;l&eacute;phone</label>
+                        <input type="tel" id="contactTel" name="telephone" placeholder="06 00 00 00 00">
+                    </div>
+
+                    <div class="form-submit">
+                        <button type="submit" class="btn btn-red">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2L11 13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+                            Envoyer la demande de devis
+                        </button>
+                    </div>
+                </form>
+
+                <div class="form-success" id="formSuccess">
+                    <div class="form-success-icon">✅</div>
+                    <h3>Demande envoy&eacute;e !</h3>
+                    <p>Merci pour votre int&eacute;r&ecirc;t. Notre &eacute;quipe vous recontactera sous 48h.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ════════════════════════════════════════
+         POURQUOI KIRAKU
+         ════════════════════════════════════════ -->
+    <section class="why-section">
+        <div class="container">
+            <div class="why-header fade-in">
+                <div class="section-label">Pourquoi KIRAKU</div>
+                <h2 class="section-title">Plus qu'un s&eacute;minaire, une exp&eacute;rience</h2>
+                <p class="section-subtitle">Nos interventions puisent dans des traditions mill&eacute;naires pour apporter des r&eacute;ponses concr&egrave;tes aux d&eacute;fis actuels du management.</p>
+            </div>
+
+            <div class="why-grid">
+                <div class="why-card fade-in fade-in-delay-1">
+                    <div class="why-card-icon">🎯</div>
+                    <h3>Ancrage corporel</h3>
+                    <p>Les apprentissages passent par le corps (Budo, Shiatsu, Do-In) pour un impact qui d&eacute;passe le cadre intellectuel.</p>
+                </div>
+
+                <div class="why-card fade-in fade-in-delay-2">
+                    <div class="why-card-icon">🤝</div>
+                    <h3>Coh&eacute;sion authentique</h3>
+                    <p>Des activit&eacute;s partag&eacute;es qui cr&eacute;ent de v&eacute;ritables liens entre les participants, au-del&agrave; des hi&eacute;rarchies.</p>
+                </div>
+
+                <div class="why-card fade-in fade-in-delay-3">
+                    <div class="why-card-icon">🌱</div>
+                    <h3>Engagement solidaire</h3>
+                    <p>Chaque s&eacute;minaire finance directement le programme Kizuna pour les enfants du Japon rural. Votre &eacute;quipe agit en apprenant.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ════════════════════════════════════════
+         CTA SECTION
+         ════════════════════════════════════════ -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-inner fade-in">
+                <div class="section-label">Parlons de votre projet</div>
+                <h2 class="section-title">Pr&ecirc;t &agrave; inspirer vos &eacute;quipes ?</h2>
+                <p>Contactez-nous pour concevoir ensemble un s&eacute;minaire sur-mesure adapt&eacute; &agrave; vos objectifs et &agrave; la taille de votre &eacute;quipe.</p>
+                <a href="mailto:contact@assokiraku.fr?subject=S%C3%A9minaire%20Entreprise" class="btn btn-white">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                    Nous contacter
+                </a>
+
+                <div class="cta-contacts">
+                    <div class="cta-contact-item">
+                        <strong>Fr&eacute;d&eacute;ric Diopoh</strong>
+                        Pr&eacute;sident
+                    </div>
+                    <div class="cta-contact-item">
+                        <strong>Olivier Berger</strong>
+                        Tr&eacute;sorier
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ════════════════════════════════════════
+         FOOTER
+         ════════════════════════════════════════ -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="footer-logo">
+                        <img src="../logo-kiraku-transparent.png" alt="KIRAKU">
+                        <span class="footer-logo-text">KIRAKU</span>
+                    </div>
+                    <p>Association Loi 1901 — Si&egrave;ge social &agrave; Yerres (91), France. Transformer des Minka abandonn&eacute;es en Lieux de Vie Solidaires pour l'enfance au Japon rural.</p>
+                    <div class="social-links">
+                        <a href="https://www.linkedin.com/company/kiraku-france" target="_blank" rel="noopener" class="social-link" aria-label="LinkedIn">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/>
+                                <rect x="2" y="9" width="4" height="12"/>
+                                <circle cx="4" cy="4" r="2"/>
+                            </svg>
+                        </a>
+                        <a href="https://www.instagram.com/kiraku_france?igsh=OTl6bXU3MTNtMjRz&utm_source=qr" target="_blank" rel="noopener" class="social-link" aria-label="Instagram">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+                                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
+                                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+                            </svg>
+                        </a>
+                        <a href="https://www.facebook.com/people/Kiraku-Association-franco-japonaise/61574390782088/" target="_blank" rel="noopener" class="social-link" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+                    </div>
+                </div>
+
+                <div>
+                    <h4>Navigation</h4>
+                    <ul class="footer-links">
+                        <li><a href="/">Accueil</a></li>
+                        <li><a href="/cours-ateliers/">Cours & Ateliers</a></li>
+                        <li><a href="/entreprise/">Entreprise</a></li>
+                        <li><a href="/#engagement">S'engager</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4>Contact</h4>
+                    <ul class="footer-links">
+                        <li><a href="mailto:contact@assokiraku.fr">contact@assokiraku.fr</a></li>
+                        <li>75011 Paris &amp; 91330 Yerres</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <span>&copy; 2026 KIRAKU 喜楽 — Tous droits r&eacute;serv&eacute;s</span>
+                <div class="footer-bottom-links">
+                    <a href="/mentions-legales/">Mentions l&eacute;gales</a>
+                    <a href="/politique-confidentialite/">Politique de confidentialit&eacute;</a>
+                </div>
+            
+                <span style="font-size:0.75rem;color:rgba(255,255,255,0.35);margin-top:8px;display:block;">Créé par <a href="https://www.shorai-group.com" target="_blank" rel="noopener" style="color:rgba(255,255,255,0.5);text-decoration:underline;">shōrAI Consulting</a></span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ════════════════════════════════════════
+         SCRIPTS
+         ════════════════════════════════════════ -->
+    <script>
+        const toggle = document.getElementById('mobileToggle');
+        const nav = document.getElementById('mainNav');
+        toggle.addEventListener('click', () => {
+            nav.classList.toggle('active');
+            toggle.classList.toggle('active');
+        });
+
+        nav.querySelectorAll('.nav-link').forEach(link => {
+            link.addEventListener('click', () => {
+                nav.classList.remove('active');
+                toggle.classList.remove('active');
+            });
+        });
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.15, rootMargin: '0px 0px -40px 0px' });
+
+        document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+
+        // ── Formulaire devis ──
+        const seminaireType = document.getElementById('seminaireType');
+        const nbParticipants = document.getElementById('nbParticipants');
+        const codePostalInput = document.getElementById('codePostal');
+        const villeInput = document.getElementById('ville');
+
+        // Nombre de participants dynamique
+        seminaireType.addEventListener('change', function() {
+            const val = this.value;
+            nbParticipants.innerHTML = '';
+            if (!val) {
+                nbParticipants.disabled = true;
+                nbParticipants.innerHTML = '<option value="">S\u00e9lectionner un s\u00e9minaire d\'abord</option>';
+                return;
+            }
+            nbParticipants.disabled = false;
+            const max = val === 'Kiwami' ? 10 : 15;
+            nbParticipants.innerHTML = '<option value="">Nombre de participants</option>';
+            for (let i = 1; i <= max; i++) {
+                const opt = document.createElement('option');
+                opt.value = i;
+                opt.textContent = i + (i === 1 ? ' participant' : ' participants');
+                nbParticipants.appendChild(opt);
+            }
+        });
+
+        // Auto-complétion ville par code postal (API gouv.fr)
+        codePostalInput.addEventListener('input', function() {
+            const cp = this.value.trim();
+            if (cp.length === 5 && /^[0-9]{5}$/.test(cp)) {
+                villeInput.value = 'Recherche...';
+                villeInput.removeAttribute('readonly');
+                fetch('https://geo.api.gouv.fr/communes?codePostal=' + cp + '&fields=nom&limit=10')
+                    .then(r => r.json())
+                    .then(data => {
+                        if (data.length === 1) {
+                            villeInput.value = data[0].nom;
+                        } else if (data.length > 1) {
+                            villeInput.value = data[0].nom;
+                            // Si plusieurs villes, permettre l'édition
+                        } else {
+                            villeInput.value = '';
+                            villeInput.placeholder = 'Code postal non trouvé';
+                        }
+                    })
+                    .catch(() => {
+                        villeInput.value = '';
+                        villeInput.placeholder = 'Saisir la ville manuellement';
+                        villeInput.removeAttribute('readonly');
+                    });
+            } else {
+                villeInput.value = '';
+                villeInput.setAttribute('readonly', '');
+                villeInput.placeholder = 'Saisir le code postal';
+            }
+        });
+
+        // Check if returning from successful FormSubmit submission
+        if (window.location.search.indexOf('success=1') > -1) {
+            var devisFormEl = document.getElementById('devisForm');
+            var devisSuccessEl = document.getElementById('formSuccess');
+            if (devisFormEl) devisFormEl.style.display = 'none';
+            if (devisSuccessEl) devisSuccessEl.classList.add('show');
+            if (window.history.replaceState) {
+                window.history.replaceState({}, '', window.location.pathname);
+            }
+            var devisSection = document.getElementById('devisFormContainer');
+            if (devisSection) devisSection.scrollIntoView({ behavior: 'smooth' });
+        }
+
+        // FormSubmit handles the POST — no JS submission needed
+        // Form validation is handled by HTML5 required attributes
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mentions Légales — KIRAKU 喜楽</title>
+    <meta name="description" content="Mentions légales de l'association KIRAKU 喜楽, association Loi 1901. Siège social : Yerres (91), France.">
+    <meta name="keywords" content="mentions légales KIRAKU, association loi 1901">
+    <link rel="canonical" href="https://assokiraku.fr/mentions-legales/">
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Mentions Légales — KIRAKU 喜楽">
+    <meta property="og:description" content="Mentions légales de l'association KIRAKU 喜楽, association Loi 1901. Siège social : Yerres (91), France.">
+    <meta property="og:url" content="https://assokiraku.fr/mentions-legales/">
+    <meta property="og:image" content="https://assokiraku.fr/hero-minka.jpg">
+    <meta property="og:site_name" content="KIRAKU 喜楽">
+    <meta property="og:locale" content="fr_FR">
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Mentions Légales — KIRAKU 喜楽">
+    <meta name="twitter:description" content="Mentions légales de l'association KIRAKU 喜楽, association Loi 1901. Siège social : Yerres (91), France.">
+    <meta name="twitter:image" content="https://assokiraku.fr/hero-minka.jpg">
+    <link rel="icon" type="image/x-icon" href="../favicon.ico">
+    <link rel="icon" type="image/png" sizes="32x32" href="../favicon-32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="../favicon-16.png">
+    <link rel="apple-touch-icon" href="../logo-kiraku-transparent.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700;900&display=swap" rel="stylesheet">
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+        :root {
+            --navy: #1A3B61;
+            --navy-dark: #142E4C;
+            --red: #BC002D;
+            --red-hover: #A00027;
+            --grey-light: #F7F7F7;
+            --white: #FFFFFF;
+            --text-dark: #2C2C2C;
+            --text-muted: #6B7280;
+            --transition: 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        html { scroll-behavior: smooth; font-size: 16px; }
+
+        body {
+            font-family: 'Lato', -apple-system, BlinkMacSystemFont, sans-serif;
+            color: var(--text-dark);
+            background: var(--white);
+            line-height: 1.7;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        a { text-decoration: none; color: inherit; transition: color var(--transition); }
+        img { max-width: 100%; height: auto; display: block; }
+
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        /* Header */
+        .header {
+            position: fixed;
+            top: 0; left: 0; right: 0;
+            z-index: 1000;
+            background: var(--navy);
+            box-shadow: 0 2px 12px rgba(0,0,0,0.2);
+        }
+
+        .header-inner {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            height: 72px;
+        }
+
+        .logo { display: flex; align-items: center; gap: 12px; }
+        .logo img { height: 48px; width: auto; }
+        .logo-text { color: var(--white); font-size: 1.3rem; font-weight: 900; letter-spacing: 3px; }
+
+        .nav { display: flex; align-items: center; gap: 8px; }
+        .nav-link {
+            color: rgba(255,255,255,0.8);
+            font-size: 0.9rem;
+            font-weight: 600;
+            padding: 8px 18px;
+            border-radius: 6px;
+            transition: all var(--transition);
+            letter-spacing: 0.3px;
+        }
+        .nav-link:hover { color: var(--white); background: rgba(255,255,255,0.08); }
+
+        .btn {
+            display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+            font-family: 'Lato', sans-serif; font-weight: 700; font-size: 0.95rem;
+            letter-spacing: 0.5px; padding: 14px 32px; border-radius: 50px;
+            border: 2px solid transparent; cursor: pointer; transition: all var(--transition);
+        }
+        .btn-red {
+            background: var(--red); color: var(--white); border-color: var(--red);
+        }
+        .btn-red:hover { background: var(--red-hover); border-color: var(--red-hover); }
+
+        .nav .btn-red { padding: 10px 24px; font-size: 0.85rem; }
+
+        .mobile-toggle { display: none; background: none; border: none; cursor: pointer; padding: 8px; }
+        .mobile-toggle span { display: block; width: 24px; height: 2px; background: var(--white); margin: 6px 0; border-radius: 2px; }
+
+        /* Page Hero */
+        .page-hero {
+            padding-top: 72px;
+            background: var(--grey-light);
+        }
+        .page-hero-inner {
+            padding: 60px 0 48px;
+        }
+        .page-hero h1 {
+            font-size: clamp(1.8rem, 4vw, 2.6rem);
+            font-weight: 900;
+            color: var(--navy);
+            margin-bottom: 8px;
+        }
+        .breadcrumb {
+            font-size: 0.85rem;
+            color: var(--text-muted);
+        }
+        .breadcrumb a { color: var(--red); }
+        .breadcrumb a:hover { text-decoration: underline; }
+
+        /* Content */
+        .legal-content {
+            padding: 64px 0 100px;
+        }
+        .legal-content .inner {
+            max-width: 800px;
+        }
+        .legal-content h2 {
+            font-size: 1.4rem;
+            font-weight: 900;
+            color: var(--navy);
+            margin-top: 48px;
+            margin-bottom: 16px;
+            padding-bottom: 8px;
+            border-bottom: 2px solid var(--grey-light);
+        }
+        .legal-content h2:first-child { margin-top: 0; }
+        .legal-content p {
+            font-size: 0.95rem;
+            color: var(--text-muted);
+            line-height: 1.85;
+            margin-bottom: 16px;
+        }
+        .legal-content ul {
+            list-style: none;
+            margin: 16px 0 24px;
+        }
+        .legal-content ul li {
+            font-size: 0.95rem;
+            color: var(--text-muted);
+            line-height: 1.85;
+            padding: 6px 0 6px 24px;
+            position: relative;
+        }
+        .legal-content ul li::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 14px;
+            width: 8px; height: 8px;
+            background: var(--red);
+            border-radius: 50%;
+        }
+        .legal-content strong { color: var(--text-dark); font-weight: 700; }
+        .legal-content a { color: var(--red); }
+        .legal-content a:hover { text-decoration: underline; }
+
+        /* Footer */
+        .footer {
+            background: var(--navy-dark);
+            color: rgba(255,255,255,0.6);
+            padding: 64px 0 0;
+        }
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 1.5fr 1fr 1fr;
+            gap: 48px;
+            padding-bottom: 48px;
+            border-bottom: 1px solid rgba(255,255,255,0.08);
+        }
+        .footer-logo { display: flex; align-items: center; gap: 12px; margin-bottom: 20px; }
+        .footer-logo img { height: 40px; }
+        .footer-logo-text { color: var(--white); font-size: 1.2rem; font-weight: 900; letter-spacing: 3px; }
+        .footer h4 { color: var(--white); font-size: 0.85rem; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; margin-bottom: 20px; }
+        .footer-links { list-style: none; }
+        .footer-links li { margin-bottom: 10px; }
+        .footer-links a { color: rgba(255,255,255,0.5); font-size: 0.9rem; transition: color var(--transition); }
+        .footer-links a:hover { color: rgba(255,255,255,0.9); }
+        .social-links { display: flex; gap: 12px; margin-top: 24px; }
+        .social-link {
+            width: 40px; height: 40px; border-radius: 50%;
+            border: 1px solid rgba(255,255,255,0.15);
+            display: flex; align-items: center; justify-content: center;
+            transition: all var(--transition);
+        }
+        .social-link:hover { background: rgba(255,255,255,0.1); border-color: rgba(255,255,255,0.3); }
+        .social-link svg { width: 18px; height: 18px; }
+        .footer-bottom {
+            padding: 24px 0;
+            display: flex; align-items: center; justify-content: space-between;
+            font-size: 0.8rem; color: rgba(255,255,255,0.4);
+        }
+        .footer-bottom-links { display: flex; gap: 24px; }
+        .footer-bottom-links a { font-size: 0.8rem; color: rgba(255,255,255,0.4); }
+        .footer-bottom-links a:hover { color: rgba(255,255,255,0.7); }
+
+        @media (max-width: 768px) {
+            .nav { display: none; }
+            .nav.active {
+                display: flex; flex-direction: column;
+                position: fixed; top: 72px; left: 0; right: 0;
+                background: var(--navy); padding: 24px; gap: 8px;
+                box-shadow: 0 8px 24px rgba(0,0,0,0.3);
+                animation: slideDown 0.3s ease;
+            }
+            @keyframes slideDown {
+                from { opacity: 0; transform: translateY(-10px); }
+                to { opacity: 1; transform: translateY(0); }
+            }
+            .nav.active .nav-link { padding: 14px 18px; font-size: 1rem; }
+            .nav.active .btn-red { margin-top: 8px; width: 100%; }
+            .mobile-toggle { display: block; }
+            .footer-grid { grid-template-columns: 1fr; gap: 40px; }
+            .footer-bottom { flex-direction: column; gap: 12px; text-align: center; }
+        }
+    </style>
+</head>
+<body>
+
+    <header class="header">
+        <div class="container header-inner">
+            <a href="/" class="logo">
+                <img src="../logo-kiraku-transparent.png" alt="KIRAKU Logo">
+                <span class="logo-text">KIRAKU</span>
+            </a>
+            <button class="mobile-toggle" id="mobileToggle" aria-label="Menu">
+                <span></span><span></span><span></span>
+            </button>
+            <nav class="nav" id="mainNav">
+                <a href="/" class="nav-link">Accueil</a>
+                <a href="/cours-ateliers/" class="nav-link">Cours & Ateliers</a>
+                <a href="/entreprise/" class="nav-link">Entreprise</a>
+                <a href="/#engagement" class="nav-link">Agir</a>
+                <a href="/contact/" class="nav-link">Contact</a>
+                <a href="https://www.helloasso.com/associations/kiraku/formulaires/1" target="_blank" rel="noopener" class="btn btn-red">Faire un Don</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="page-hero">
+        <div class="container">
+            <div class="page-hero-inner">
+                <div class="breadcrumb"><a href="/">Accueil</a> / Mentions légales</div>
+                <h1>Mentions Légales</h1>
+            </div>
+        </div>
+    </section>
+
+    <section class="legal-content">
+        <div class="container">
+            <div class="inner">
+
+                <h2>1. Présentation de l'association</h2>
+                <p>En vertu de l'article 6 de la loi n° 2004-575 du 21 juin 2004 pour la confiance dans l'économie numérique, il est précisé aux utilisateurs du site internet l'identité de l'éditeur :</p>
+                <ul>
+                    <li><strong>Nom de l'association :</strong> KIRAKU</li>
+                    <li><strong>Forme juridique :</strong> Association déclarée (Catégorie juridique 9220), régie par la loi du 1er juillet 1901.</li>
+                    <li><strong>Siège social :</strong> 5 rue des Primevères, 91330 Yerres, France.</li>
+                    <li><strong>Numéro RNA :</strong> W912017136.</li>
+                    <li><strong>Numéro SIREN :</strong> 102 911 955.</li>
+                    <li><strong>Numéro SIRET :</strong> 102 911 955 00015.</li>
+                    <li><strong>Activité Principale Exercée (APE) :</strong> 88.99B – Action sociale sans hébergement n.c.a.</li>
+                    <li><strong>Directeur de la publication :</strong> Monsieur le Président de l'association KIRAKU.</li>
+                    <li><strong>Contact :</strong> <a href="mailto:contact@assokiraku.fr">contact@assokiraku.fr</a></li>
+                </ul>
+
+                <h2>2. Hébergement</h2>
+                <p>Le site internet est hébergé par :</p>
+                <ul>
+                    <li><strong>Hébergeur :</strong> Hostinger</li>
+                    <li><strong>Adresse :</strong> UAB. Švitrigailos str. 34, Vilnius 03230 Lithuania.</li>
+                </ul>
+
+                <h2>3. Propriété intellectuelle</h2>
+                <p>L'association KIRAKU est propriétaire des droits de propriété intellectuelle ou détient les droits d'usage sur tous les éléments accessibles sur le site (textes, images du projet Renaissance Minka, logos, icônes). Toute reproduction ou adaptation est interdite sans autorisation écrite préalable.</p>
+
+                <h2>4. Gestion des dons et collectes (HelloAsso)</h2>
+                <p>L'association KIRAKU appartient au champ de l'Économie Sociale et Solidaire (ESS). Les fonds collectés via la plateforme sécurisée <strong>HelloAsso</strong> (Dons, Crowdfunding pour la Renaissance Minka, et Adhésions solidaires) sont exclusivement destinés à nos missions d'action sociale et culturelle.</p>
+
+                <h2>5. Protection des données personnelles (RGPD)</h2>
+                <p>Conformément à la loi 78-17 du 6 janvier 1978 modifiée, vous disposez d'un droit d'accès et de rectification aux données vous concernant.</p>
+                <ul>
+                    <li>Ce droit peut s'exercer auprès du siège social situé à <strong>Yerres</strong>.</li>
+                    <li>Pour toute demande, contactez : <a href="mailto:contact@assokiraku.fr">contact@assokiraku.fr</a></li>
+                </ul>
+
+                <h2>6. Limitation de responsabilité</h2>
+                <p>L'association KIRAKU s'efforce d'assurer l'exactitude des informations diffusées. Toutefois, elle ne saurait être tenue responsable des omissions. Conformément à son projet associatif, l'association précise qu'elle ne compte pas acheter de maisons à Yerres en dehors du cadre strict de ses missions d'intérêt général décrites sur ce site.</p>
+
+                <h2>7. Droit applicable</h2>
+                <p>Tout litige en relation avec l'utilisation du site de l'association KIRAKU est soumis au droit français. Il est fait attribution exclusive de juridiction aux tribunaux compétents dépendant du siège social (Essonne).</p>
+
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="footer-logo">
+                        <img src="../logo-kiraku-transparent.png" alt="KIRAKU">
+                        <span class="footer-logo-text">KIRAKU</span>
+                    </div>
+                    <p>Association Loi 1901 — Si&egrave;ge social &agrave; Yerres (91), France. Transformer des Minka abandonn&eacute;es en Lieux de Vie Solidaires pour l'enfance au Japon rural.</p>
+                    <div class="social-links">
+                        <a href="https://www.linkedin.com/company/kiraku-france" target="_blank" rel="noopener" class="social-link" aria-label="LinkedIn">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+                        </a>
+                        <a href="https://www.facebook.com/people/Kiraku-Association-franco-japonaise/61574390782088/" target="_blank" rel="noopener" class="social-link" aria-label="Facebook">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+                        </a>
+                        <a href="https://www.instagram.com/kiraku_france?igsh=OTl6bXU3MTNtMjRz&amp;utm_source=qr" target="_blank" rel="noopener" class="social-link" aria-label="Instagram">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+                        </a>
+                    </div>
+                </div>
+
+                <div>
+                    <h4>Navigation</h4>
+                    <ul class="footer-links">
+                        <li><a href="/">Accueil</a></li>
+                        <li><a href="/cours-ateliers/">Cours & Ateliers</a></li>
+                        <li><a href="/entreprise/">Entreprise</a></li>
+                        <li><a href="/#engagement">S'engager</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4>Contact</h4>
+                    <ul class="footer-links">
+                        <li><a href="mailto:contact@assokiraku.fr">contact@assokiraku.fr</a></li>
+                        <li>75011 Paris &amp; 91330 Yerres</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <span>&copy; 2026 KIRAKU 喜楽 — Tous droits r&eacute;serv&eacute;s</span>
+                <div class="footer-bottom-links">
+                    <a href="/mentions-legales/">Mentions l&eacute;gales</a>
+                    <a href="/politique-confidentialite/">Politique de confidentialit&eacute;</a>
+                </div>
+            
+                <span style="font-size:0.75rem;color:rgba(255,255,255,0.35);margin-top:8px;display:block;">Créé par <a href="https://www.shorai-group.com" target="_blank" rel="noopener" style="color:rgba(255,255,255,0.5);text-decoration:underline;">shōrAI Consulting</a></span>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const toggle = document.getElementById('mobileToggle');
+        const nav = document.getElementById('mainNav');
+        toggle.addEventListener('click', () => { nav.classList.toggle('active'); });
+    </script>
+
+</body>
+</html>

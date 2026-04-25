@@ -1,0 +1,1363 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cours & Ateliers japonais — KIRAKU 喜楽</title>
+    <meta name="description" content="Découvrez nos cours de japonais (JLPT N5-N1), ateliers d'ikebana, calligraphie, kintsugi, cuisine japonaise, shiatsu et voyages d'immersion au Japon.">
+    <meta name="keywords" content="cours japonais, atelier ikebana, calligraphie japonaise, kintsugi, cuisine japonaise, shiatsu, Paris, Yerres">
+    <link rel="canonical" href="https://assokiraku.fr/cours-ateliers/">
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Cours & Ateliers japonais — KIRAKU 喜楽">
+    <meta property="og:description" content="Découvrez nos cours de japonais (JLPT N5-N1), ateliers d'ikebana, calligraphie, kintsugi, cuisine japonaise, shiatsu et voyages d'immersion au Japon.">
+    <meta property="og:url" content="https://assokiraku.fr/cours-ateliers/">
+    <meta property="og:image" content="https://assokiraku.fr/hero-minka.jpg">
+    <meta property="og:site_name" content="KIRAKU 喜楽">
+    <meta property="og:locale" content="fr_FR">
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Cours & Ateliers japonais — KIRAKU 喜楽">
+    <meta name="twitter:description" content="Découvrez nos cours de japonais (JLPT N5-N1), ateliers d'ikebana, calligraphie, kintsugi, cuisine japonaise, shiatsu et voyages d'immersion au Japon.">
+    <meta name="twitter:image" content="https://assokiraku.fr/hero-minka.jpg">
+    <link rel="icon" type="image/x-icon" href="../favicon.ico">
+    <link rel="icon" type="image/png" sizes="32x32" href="../favicon-32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="../favicon-16.png">
+    <link rel="apple-touch-icon" href="../logo-kiraku-transparent.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700;900&display=swap" rel="stylesheet">
+    <style>
+        /* ═══════════════════════════════════════
+           RESET & BASE
+           ═══════════════════════════════════════ */
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+        :root {
+            --navy: #1A3B61;
+            --navy-dark: #142E4C;
+            --red: #BC002D;
+            --red-hover: #A00027;
+            --brown: #9C6B51;
+            --brown-light: #B07D65;
+            --grey-light: #F7F7F7;
+            --white: #FFFFFF;
+            --text-dark: #2C2C2C;
+            --text-muted: #6B7280;
+            --text-light: #D1D5DB;
+            --shadow-sm: 0 1px 3px rgba(0,0,0,0.08);
+            --shadow-md: 0 4px 16px rgba(0,0,0,0.10);
+            --shadow-lg: 0 8px 32px rgba(0,0,0,0.12);
+            --radius: 8px;
+            --radius-lg: 16px;
+            --transition: 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        html { scroll-behavior: smooth; font-size: 16px; }
+
+        body {
+            font-family: 'Lato', -apple-system, BlinkMacSystemFont, sans-serif;
+            color: var(--text-dark);
+            background: var(--white);
+            line-height: 1.7;
+            -webkit-font-smoothing: antialiased;
+            overflow-x: hidden;
+        }
+
+        img { max-width: 100%; height: auto; display: block; }
+        a { text-decoration: none; color: inherit; transition: color var(--transition); }
+
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        h1, h2, h3, h4 { line-height: 1.2; }
+
+        .section-label {
+            font-size: 0.8rem;
+            font-weight: 700;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            margin-bottom: 12px;
+        }
+
+        .section-title {
+            font-size: clamp(1.8rem, 4vw, 2.6rem);
+            font-weight: 900;
+            margin-bottom: 20px;
+        }
+
+        .section-subtitle {
+            font-size: 1.05rem;
+            font-weight: 300;
+            line-height: 1.8;
+            max-width: 640px;
+        }
+
+        /* ═══════════════════════════════════════
+           BUTTONS
+           ═══════════════════════════════════════ */
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            font-family: 'Lato', sans-serif;
+            font-weight: 700;
+            font-size: 0.95rem;
+            letter-spacing: 0.5px;
+            padding: 14px 32px;
+            border-radius: 50px;
+            border: 2px solid transparent;
+            cursor: pointer;
+            transition: all var(--transition);
+            text-align: center;
+        }
+
+        .btn-red {
+            background: var(--red);
+            color: var(--white);
+            border-color: var(--red);
+        }
+        .btn-red:hover {
+            background: var(--red-hover);
+            border-color: var(--red-hover);
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(188, 0, 45, 0.3);
+        }
+
+        .btn-ghost-white {
+            background: transparent;
+            color: var(--white);
+            border-color: rgba(255,255,255,0.5);
+        }
+        .btn-ghost-white:hover {
+            background: rgba(255,255,255,0.1);
+            border-color: var(--white);
+        }
+
+        .btn-ghost-navy {
+            background: transparent;
+            color: var(--navy);
+            border-color: var(--navy);
+        }
+        .btn-ghost-navy:hover {
+            background: var(--navy);
+            color: var(--white);
+        }
+
+        /* ═══════════════════════════════════════
+           HEADER / NAVIGATION
+           ═══════════════════════════════════════ */
+        .header {
+            position: fixed;
+            top: 0; left: 0; right: 0;
+            z-index: 1000;
+            background: var(--navy);
+            box-shadow: 0 2px 12px rgba(0,0,0,0.2);
+            transition: background var(--transition);
+        }
+
+        .header-inner {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            height: 72px;
+        }
+
+        .logo { display: flex; align-items: center; gap: 12px; }
+        .logo img { height: 48px; width: auto; }
+        .logo-text {
+            color: var(--white);
+            font-size: 1.3rem;
+            font-weight: 900;
+            letter-spacing: 3px;
+        }
+
+        .nav { display: flex; align-items: center; gap: 8px; }
+        .nav-link {
+            color: rgba(255,255,255,0.8);
+            font-size: 0.9rem;
+            font-weight: 600;
+            padding: 8px 18px;
+            border-radius: 6px;
+            transition: all var(--transition);
+            letter-spacing: 0.3px;
+        }
+        .nav-link:hover { color: var(--white); background: rgba(255,255,255,0.08); }
+        .nav-link.active { color: var(--white); background: rgba(255,255,255,0.12); }
+        .nav .btn-red { padding: 10px 24px; font-size: 0.85rem; }
+
+        .mobile-toggle {
+            display: none;
+            background: none;
+            border: none;
+            cursor: pointer;
+            padding: 8px;
+        }
+        .mobile-toggle span {
+            display: block;
+            width: 24px;
+            height: 2px;
+            background: var(--white);
+            margin: 6px 0;
+            transition: all var(--transition);
+            border-radius: 2px;
+        }
+
+        /* ═══════════════════════════════════════
+           PAGE HERO — Full visual
+           ═══════════════════════════════════════ */
+        .page-hero {
+            padding-top: 72px;
+            min-height: 70vh;
+            display: flex;
+            align-items: center;
+            position: relative;
+            overflow: hidden;
+            background: #000;
+        }
+
+        .page-hero-bg {
+            position: absolute;
+            inset: 0;
+            z-index: 0;
+        }
+
+        .page-hero-bg img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            opacity: 0.5;
+        }
+
+        .page-hero::after {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(180deg, rgba(0,0,0,0.3) 0%, rgba(26,59,97,0.6) 100%);
+            z-index: 1;
+        }
+
+        .page-hero-inner {
+            position: relative;
+            z-index: 2;
+            padding: 80px 0 100px;
+            text-align: center;
+            color: var(--white);
+        }
+
+        .page-hero .hero-label {
+            display: inline-block;
+            font-size: 0.75rem;
+            font-weight: 700;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            color: rgba(255,255,255,0.7);
+            margin-bottom: 20px;
+            padding: 6px 16px;
+            border: 1px solid rgba(255,255,255,0.25);
+            border-radius: 50px;
+        }
+
+        .page-hero h1 {
+            font-size: clamp(2.4rem, 6vw, 4rem);
+            font-weight: 900;
+            line-height: 1.1;
+            margin-bottom: 24px;
+        }
+
+        .page-hero p {
+            font-size: 1.15rem;
+            font-weight: 300;
+            line-height: 1.8;
+            color: rgba(255,255,255,0.85);
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        /* ═══════════════════════════════════════
+           CATEGORY BANNER — Full-width photo
+           ═══════════════════════════════════════ */
+        .category-banner {
+            position: relative;
+            height: 360px;
+            overflow: hidden;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .category-banner img {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .category-banner::after {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(180deg, rgba(26,59,97,0.5) 0%, rgba(26,59,97,0.75) 100%);
+        }
+
+        .category-banner-content {
+            position: relative;
+            z-index: 2;
+            text-align: center;
+            color: var(--white);
+            padding: 0 24px;
+        }
+
+        .category-banner-content .section-label {
+            color: rgba(255,255,255,0.6);
+        }
+
+        .category-banner-content .section-title {
+            color: var(--white);
+            font-size: clamp(2rem, 5vw, 3rem);
+            margin-bottom: 12px;
+        }
+
+        .category-banner-content p {
+            font-size: 1.05rem;
+            font-weight: 300;
+            color: rgba(255,255,255,0.8);
+            max-width: 560px;
+            margin: 0 auto;
+            line-height: 1.7;
+        }
+
+        /* ═══════════════════════════════════════
+           COURSE CARDS — Image cards
+           ═══════════════════════════════════════ */
+        .courses-section {
+            padding: 80px 0;
+        }
+
+        .courses-section:nth-child(odd) {
+            background: var(--grey-light);
+        }
+
+        .courses-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 28px;
+        }
+
+        .courses-grid.grid-2 {
+            grid-template-columns: repeat(2, 1fr);
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .course-card {
+            background: var(--white);
+            border-radius: var(--radius-lg);
+            overflow: hidden;
+            transition: all var(--transition);
+            box-shadow: var(--shadow-sm);
+        }
+
+        .course-card:hover {
+            transform: translateY(-8px);
+            box-shadow: var(--shadow-lg);
+        }
+
+        .course-card-img {
+            position: relative;
+            height: 200px;
+            overflow: hidden;
+        }
+
+        .course-card-img img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+        }
+
+        .course-card:hover .course-card-img img {
+            transform: scale(1.06);
+        }
+
+        .course-card-img .tag {
+            position: absolute;
+            top: 16px;
+            left: 16px;
+            font-size: 0.65rem;
+            font-weight: 700;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+            color: var(--white);
+            background: var(--red);
+            padding: 5px 14px;
+            border-radius: 50px;
+            z-index: 2;
+        }
+
+        /* Placeholder for images not yet available */
+        .course-card-img.placeholder {
+            background: linear-gradient(135deg, var(--navy) 0%, var(--brown) 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .course-card-img.placeholder .placeholder-icon {
+            font-size: 3rem;
+            opacity: 0.5;
+        }
+
+        .course-card-body {
+            padding: 28px 24px;
+        }
+
+        .course-card-body h3 {
+            font-size: 1.1rem;
+            font-weight: 900;
+            color: var(--navy);
+            margin-bottom: 10px;
+        }
+
+        .course-card-body p {
+            font-size: 0.9rem;
+            color: var(--text-muted);
+            line-height: 1.7;
+            font-weight: 300;
+        }
+
+        .course-card-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            margin-top: 16px;
+            font-size: 0.85rem;
+            font-weight: 700;
+            color: var(--red);
+            transition: all var(--transition);
+        }
+
+        .course-card-link svg {
+            transition: transform var(--transition);
+        }
+
+        .course-card:hover .course-card-link {
+            color: var(--red-hover);
+        }
+
+        .course-card:hover .course-card-link svg {
+            transform: translateX(4px);
+        }
+
+        a.course-card-wrapper {
+            display: block;
+            text-decoration: none;
+            color: inherit;
+        }
+
+        /* ═══════════════════════════════════════
+           INTRO TRANSITION — Breathing space
+           ═══════════════════════════════════════ */
+        .intro-transition {
+            padding: 80px 0 60px;
+            text-align: center;
+            background: var(--white);
+            position: relative;
+        }
+
+        .intro-transition::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 1px;
+            height: 48px;
+            background: linear-gradient(180deg, var(--navy) 0%, rgba(26,59,97,0.1) 100%);
+        }
+
+        .intro-transition .intro-icon {
+            display: inline-block;
+            font-size: 1.6rem;
+            margin-bottom: 20px;
+            opacity: 0.7;
+        }
+
+        .intro-transition h2 {
+            font-size: 1.4rem;
+            font-weight: 300;
+            color: var(--navy);
+            max-width: 600px;
+            margin: 0 auto 12px;
+            line-height: 1.6;
+        }
+
+        .intro-transition p {
+            font-size: 0.95rem;
+            color: var(--text-muted);
+            font-weight: 300;
+            max-width: 480px;
+            margin: 0 auto;
+            line-height: 1.7;
+        }
+
+        .intro-nav-pills {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin-top: 32px;
+        }
+
+        .intro-nav-pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            font-size: 0.8rem;
+            font-weight: 600;
+            letter-spacing: 0.5px;
+            color: var(--navy);
+            padding: 10px 22px;
+            border: 1px solid rgba(26,59,97,0.15);
+            border-radius: 50px;
+            transition: all var(--transition);
+        }
+
+        .intro-nav-pill:hover {
+            background: var(--navy);
+            color: var(--white);
+            border-color: var(--navy);
+        }
+
+        /* ═══════════════════════════════════════
+           VOYAGE SECTION — Immersive
+           ═══════════════════════════════════════ */
+        .voyage-hero {
+            position: relative;
+            min-height: 500px;
+            display: flex;
+            align-items: center;
+            overflow: hidden;
+            background: #000;
+        }
+
+        .voyage-hero-bg {
+            position: absolute;
+            inset: 0;
+        }
+
+        .voyage-hero-bg img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            opacity: 0.4;
+        }
+
+        .voyage-hero::after {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(135deg, rgba(20,46,76,0.8) 0%, rgba(0,0,0,0.5) 100%);
+            z-index: 1;
+        }
+
+        .voyage-hero-content {
+            position: relative;
+            z-index: 2;
+            padding: 80px 0;
+            color: var(--white);
+            max-width: 600px;
+        }
+
+        .voyage-hero-content .section-label { color: rgba(255,255,255,0.5); }
+        .voyage-hero-content .section-title {
+            color: var(--white);
+            font-size: clamp(2rem, 5vw, 3rem);
+        }
+        .voyage-hero-content p {
+            font-size: 1.05rem;
+            font-weight: 300;
+            color: rgba(255,255,255,0.8);
+            line-height: 1.8;
+        }
+
+        .voyage-steps {
+            padding: 80px 0;
+            background: var(--navy-dark);
+        }
+
+        .voyage-steps-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 0;
+        }
+
+        .voyage-step-card {
+            position: relative;
+            overflow: hidden;
+        }
+
+        .voyage-step-card-img {
+            height: 320px;
+            overflow: hidden;
+        }
+
+        .voyage-step-card-img img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .voyage-step-card-body {
+            padding: 40px;
+            color: var(--white);
+            background: var(--navy-dark);
+        }
+
+        .voyage-step-card-body .step-num {
+            font-size: 0.7rem;
+            font-weight: 700;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            color: var(--red);
+            margin-bottom: 12px;
+        }
+
+        .voyage-step-card-body h3 {
+            font-size: 1.3rem;
+            font-weight: 900;
+            margin-bottom: 14px;
+        }
+
+        .voyage-step-card-body p {
+            font-size: 0.95rem;
+            font-weight: 300;
+            color: rgba(255,255,255,0.7);
+            line-height: 1.8;
+        }
+
+        .voyage-solidaire {
+            padding: 80px 0;
+            background: var(--brown);
+            text-align: center;
+            color: var(--white);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .voyage-solidaire::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(135deg, rgba(156,107,81,0.15) 0%, rgba(26,59,97,0.1) 100%);
+            pointer-events: none;
+        }
+
+        .voyage-solidaire-inner {
+            position: relative;
+            z-index: 1;
+        }
+
+        .voyage-solidaire .section-label { color: rgba(255,255,255,0.6); }
+        .voyage-solidaire .section-title { color: var(--white); }
+        .voyage-solidaire p {
+            font-size: 1.05rem;
+            color: rgba(255,255,255,0.85);
+            font-weight: 300;
+            max-width: 560px;
+            margin: 0 auto 32px;
+            line-height: 1.8;
+        }
+
+        /* ═══════════════════════════════════════
+           CTA SECTION
+           ═══════════════════════════════════════ */
+        .cta-section {
+            padding: 80px 0;
+            background: var(--grey-light);
+            text-align: center;
+        }
+
+        .cta-section .section-label { color: var(--red); }
+        .cta-section .section-title { color: var(--navy); margin-bottom: 12px; }
+        .cta-section p {
+            font-size: 1.05rem;
+            color: var(--text-muted);
+            font-weight: 300;
+            max-width: 500px;
+            margin: 0 auto 32px;
+            line-height: 1.8;
+        }
+
+        /* ═══════════════════════════════════════
+           FOOTER
+           ═══════════════════════════════════════ */
+        .footer {
+            background: var(--navy-dark);
+            color: rgba(255,255,255,0.6);
+            padding: 64px 0 0;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 1.5fr 1fr 1fr;
+            gap: 48px;
+            padding-bottom: 48px;
+            border-bottom: 1px solid rgba(255,255,255,0.08);
+        }
+
+        .footer-logo { display: flex; align-items: center; gap: 12px; margin-bottom: 20px; }
+        .footer-logo img { height: 40px; }
+        .footer-logo-text {
+            color: var(--white);
+            font-size: 1.2rem;
+            font-weight: 900;
+            letter-spacing: 3px;
+        }
+
+        .footer h4 {
+            color: var(--white);
+            font-size: 0.85rem;
+            font-weight: 700;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            margin-bottom: 20px;
+        }
+
+        .footer-links { list-style: none; }
+        .footer-links li { margin-bottom: 10px; }
+        .footer-links a {
+            color: rgba(255,255,255,0.5);
+            font-size: 0.9rem;
+            transition: color var(--transition);
+        }
+        .footer-links a:hover { color: rgba(255,255,255,0.9); }
+
+        .social-links { display: flex; gap: 12px; margin-top: 24px; }
+        .social-link {
+            width: 40px; height: 40px;
+            border-radius: 50%;
+            border: 1px solid rgba(255,255,255,0.15);
+            display: flex; align-items: center; justify-content: center;
+            transition: all var(--transition);
+        }
+        .social-link:hover {
+            background: rgba(255,255,255,0.1);
+            border-color: rgba(255,255,255,0.3);
+        }
+        .social-link svg { width: 18px; height: 18px; }
+
+        .footer-bottom {
+            padding: 24px 0;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            font-size: 0.8rem;
+            color: rgba(255,255,255,0.4);
+        }
+
+        .footer-bottom-links { display: flex; gap: 24px; }
+        .footer-bottom-links a { font-size: 0.8rem; }
+        .footer-bottom-links a:hover { color: rgba(255,255,255,0.7); }
+
+        /* ═══════════════════════════════════════
+           RESPONSIVE
+           ═══════════════════════════════════════ */
+        @media (max-width: 1024px) {
+            .courses-grid { grid-template-columns: repeat(2, 1fr); }
+            .courses-grid.grid-2 { grid-template-columns: repeat(2, 1fr); }
+            .footer-grid { grid-template-columns: 1fr 1fr; }
+            .voyage-steps-grid { grid-template-columns: 1fr; }
+        }
+
+        @media (max-width: 768px) {
+            .nav { display: none; }
+            .nav.active {
+                display: flex;
+                flex-direction: column;
+                position: fixed;
+                top: 72px; left: 0; right: 0;
+                background: var(--navy);
+                padding: 24px;
+                gap: 8px;
+                box-shadow: 0 8px 24px rgba(0,0,0,0.3);
+                animation: slideDown 0.3s ease;
+            }
+            @keyframes slideDown {
+                from { opacity: 0; transform: translateY(-10px); }
+                to { opacity: 1; transform: translateY(0); }
+            }
+            .nav.active .nav-link { padding: 14px 18px; font-size: 1rem; }
+            .nav.active .btn-red { margin-top: 8px; width: 100%; }
+            .mobile-toggle { display: block; }
+
+            .courses-grid,
+            .courses-grid.grid-2 {
+                grid-template-columns: 1fr;
+                max-width: 440px;
+                margin: 0 auto;
+            }
+
+            .category-banner { height: 280px; }
+
+            .page-hero { min-height: 50vh; }
+
+            .voyage-step-card-img { height: 240px; }
+            .voyage-step-card-body { padding: 28px; }
+
+            .footer-grid { grid-template-columns: 1fr; gap: 40px; }
+            .footer-bottom {
+                flex-direction: column;
+                gap: 12px;
+                text-align: center;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .page-hero h1 { font-size: 2rem; }
+            .category-banner { height: 220px; }
+        }
+
+        /* ═══════════════════════════════════════
+           ANIMATIONS
+           ═══════════════════════════════════════ */
+        .fade-in {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: opacity 0.7s ease, transform 0.7s ease;
+        }
+
+        .fade-in.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .fade-in-delay-1 { transition-delay: 0.1s; }
+        .fade-in-delay-2 { transition-delay: 0.2s; }
+        .fade-in-delay-3 { transition-delay: 0.3s; }
+        .fade-in-delay-4 { transition-delay: 0.4s; }
+
+    </style>
+
+    <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "Course",
+  "name": "Cours & Ateliers japonais",
+  "description": "Découvrez nos cours de japonais (JLPT N5-N1), ateliers d'ikebana, calligraphie, kintsugi, cuisine japonaise, shiatsu et voyages d'immersion au Japon.",
+  "url": "https://assokiraku.fr/cours-ateliers/",
+  "provider": {
+    "@type": "Organization",
+    "name": "KIRAKU 喜楽",
+    "url": "https://assokiraku.fr"
+  },
+  "inLanguage": "fr",
+  "availableLanguage": "fr",
+  "locationCreated": {
+    "@type": "Place",
+    "name": "KIRAKU",
+    "address": [
+      {
+        "@type": "PostalAddress",
+        "addressLocality": "Paris",
+        "postalCode": "75011",
+        "addressCountry": "FR"
+      },
+      {
+        "@type": "PostalAddress",
+        "addressLocality": "Yerres",
+        "postalCode": "91330",
+        "addressCountry": "FR"
+      }
+    ]
+  }
+}</script>
+</head>
+<body>
+
+    <!-- ════════════════════════════════════════
+         HEADER
+         ════════════════════════════════════════ -->
+    <header class="header" id="header">
+        <div class="container header-inner">
+            <a href="/" class="logo">
+                <img src="../logo-kiraku-transparent.png" alt="KIRAKU Logo">
+                <span class="logo-text">KIRAKU</span>
+            </a>
+            <button class="mobile-toggle" id="mobileToggle" aria-label="Menu">
+                <span></span><span></span><span></span>
+            </button>
+            <nav class="nav" id="mainNav">
+                <a href="/" class="nav-link">Accueil</a>
+                <a href="/cours-ateliers/" class="nav-link active">Cours & Ateliers</a>
+                <a href="/entreprise/" class="nav-link">Entreprise</a>
+                <a href="/#engagement" class="nav-link">Agir</a>
+                <a href="/contact/" class="nav-link">Contact</a>
+                <a href="https://www.helloasso.com/associations/kiraku/formulaires/1" target="_blank" rel="noopener" class="btn btn-red">Faire un Don</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- ════════════════════════════════════════
+         PAGE HERO — Photo plein écran
+         ════════════════════════════════════════ -->
+    <section class="page-hero">
+        <div class="page-hero-bg">
+            <img src="../asian-woman-wearing-japanese-traditional-kimono-cherry-blossom-spring-kyoto-temple-japan.jpg" alt="Temple japonais au printemps">
+        </div>
+        <div class="container">
+            <div class="page-hero-inner fade-in">
+                <div class="hero-label">Explorer & Apprendre</div>
+                <h1>Cours & Ateliers</h1>
+                <p>Plongez dans la culture japonaise authentique. De la langue aux arts, de la table au bien-être, chaque atelier est une porte ouverte sur le Japon.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ════════════════════════════════════════
+         INTRO TRANSITION — Respiration élégante
+         ════════════════════════════════════════ -->
+    <section class="intro-transition fade-in">
+        <div class="container">
+            <div class="intro-icon">道</div>
+            <h2>Cinq chemins pour explorer la culture japonaise</h2>
+            <p>Choisissez votre voie parmi nos disciplines, ou laissez-vous guider par la curiosité.</p>
+            <nav class="intro-nav-pills">
+                <a href="#langue" class="intro-nav-pill">🗾 Langue</a>
+                <a href="#arts" class="intro-nav-pill">🎨 Arts & Do</a>
+                <a href="#bienetre" class="intro-nav-pill">🥋 Bien-être</a>
+                <a href="#gastronomie" class="intro-nav-pill">🍜 Gastronomie</a>
+                <a href="#voyage" class="intro-nav-pill">✈️ Voyage</a>
+            </nav>
+        </div>
+    </section>
+
+    <!-- ════════════════════════════════════════
+         LANGUE JAPONAISE
+         ════════════════════════════════════════ -->
+    <div class="category-banner fade-in" id="langue">
+        <img src="../woman-practicing-japanese-handwriting-indoors.jpg" alt="Apprentissage du japonais — écriture">
+        <div class="category-banner-content">
+            <div class="section-label">Langue</div>
+            <h2 class="section-title">Langue Japonaise</h2>
+            <p>Du premier mot au JLPT N1, un parcours structuré pour tous les niveaux, en ligne ou en salle.</p>
+        </div>
+    </div>
+
+    <section class="courses-section">
+        <div class="container">
+            <div class="courses-grid grid-2">
+                <a href="/cours/japonais/" class="course-card-wrapper">
+                <div class="course-card fade-in fade-in-delay-1">
+                    <div class="course-card-img">
+                        <img src="../woman-practicing-japanese-handwriting-indoors.jpg" alt="Cours de japonais — écriture et pratique">
+                        <span class="tag">En ligne & Présentiel</span>
+                    </div>
+                    <div class="course-card-body">
+                        <h3>Cours de japonais</h3>
+                        <p>Programme progressif du niveau débutant au JLPT N1. Approche communicative alliant écriture (Hiragana, Katakana, Kanji), grammaire et conversation.</p>
+                        <span class="course-card-link">En savoir plus <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+                    </div>
+                </div>
+                </a>
+
+                <a href="/cours/ateliers-voyage/" class="course-card-wrapper">
+                <div class="course-card fade-in fade-in-delay-2">
+                    <div class="course-card-img">
+                        <img src="../red-torii-gates-walkway-fushimi-inari-taisha-shrine-kyoto-japan.jpg" alt="Torii de Fushimi Inari — Ateliers Voyage">
+                    </div>
+                    <div class="course-card-body">
+                        <h3>Ateliers Voyage</h3>
+                        <p>Les codes culturels, le vocabulaire essentiel, les expressions du quotidien : tout ce qu'il faut pour voyager sereinement au Japon.</p>
+                        <span class="course-card-link">En savoir plus <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+                    </div>
+                </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ════════════════════════════════════════
+         ARTS TRADITIONNELS & DO
+         ════════════════════════════════════════ -->
+    <div class="category-banner fade-in" id="arts">
+        <img src="../close-up-teacher-doing-japanese-calligraphy-called-shodo.jpg" alt="Calligraphie japonaise Shodo">
+        <div class="category-banner-content">
+            <div class="section-label">Arts traditionnels & Do</div>
+            <h2 class="section-title">L'art comme chemin</h2>
+            <p>Les arts japonais ne sont pas de simples techniques : ce sont des voies (Do) vers la présence, la patience et l'harmonie.</p>
+        </div>
+    </div>
+
+    <section class="courses-section">
+        <div class="container">
+            <div class="courses-grid">
+                <a href="/cours/the-japonais/" class="course-card-wrapper">
+                <div class="course-card fade-in fade-in-delay-1">
+                    <div class="course-card-img">
+                        <img src="../ceremonie-the-matcha.jpg" alt="Cérémonie du thé japonais">
+                    </div>
+                    <div class="course-card-body">
+                        <h3>Autour du thé japonais</h3>
+                        <p>Introduction sur l'histoire du thé au Japon, dégustation de thés japonais et initiation à la cérémonie du thé (Chanoyu).</p>
+                        <span class="course-card-link">En savoir plus <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+                    </div>
+                </div>
+                </a>
+
+                <a href="/cours/calligraphie-shodo/" class="course-card-wrapper">
+                <div class="course-card fade-in fade-in-delay-2">
+                    <div class="course-card-img">
+                        <img src="../chinese-ink-assortment-close-up.jpg" alt="Encre et pinceaux — Calligraphie Shodo">
+                    </div>
+                    <div class="course-card-body">
+                        <h3>Shodo — Calligraphie</h3>
+                        <p>Initiation à la calligraphie japonaise : histoire, postures, techniques du pinceau et travail de l'encre sumi sur papier washi.</p>
+                        <span class="course-card-link">En savoir plus <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+                    </div>
+                </div>
+                </a>
+
+                <a href="/cours/origami/" class="course-card-wrapper">
+                <div class="course-card fade-in fade-in-delay-3">
+                    <div class="course-card-img">
+                        <img src="../origami-grue-atelier.jpg" alt="Origami — art du pliage">
+                    </div>
+                    <div class="course-card-body">
+                        <h3>Origami</h3>
+                        <p>L'art du pliage : des modèles classiques aux créations contemporaines. Patience, précision et poésie du papier.</p>
+                        <span class="course-card-link">En savoir plus <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+                    </div>
+                </div>
+                </a>
+
+                <a href="/cours/ikebana/" class="course-card-wrapper">
+                <div class="course-card fade-in fade-in-delay-1">
+                    <div class="course-card-img">
+                        <img src="../cherry-blossoms-castle-himeji-japan.jpg" alt="Cerisiers en fleurs — Ikebana">
+                    </div>
+                    <div class="course-card-body">
+                        <h3>Ikebana</h3>
+                        <p>L'art floral japonais : composer avec la nature, les saisons et le vide. Chaque arrangement est une méditation vivante.</p>
+                        <span class="course-card-link">En savoir plus <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+                    </div>
+                </div>
+                </a>
+
+                <a href="/cours/kintsugi/" class="course-card-wrapper">
+                <div class="course-card fade-in fade-in-delay-2">
+                    <div class="course-card-img">
+                        <img src="../kintsugi-atelier.jpg" alt="Atelier Kintsugi — réparation à l'or">
+                    </div>
+                    <div class="course-card-body">
+                        <h3>Kintsugi</h3>
+                        <p>L'art de réparer avec de l'or. Sublimer les cassures, célébrer l'imperfection : une philosophie wabi-sabi appliquée.</p>
+                        <span class="course-card-link">En savoir plus <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+                    </div>
+                </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ════════════════════════════════════════
+         BIEN-ÊTRE & SANTÉ
+         ════════════════════════════════════════ -->
+    <div class="category-banner fade-in" id="bienetre">
+        <img src="../bamboo-forest-asian-woman-wearing-japanese-traditional-kimono-bamboo-forest-kyoto-japan.jpg" alt="Forêt de bambous — Sérénité">
+        <div class="category-banner-content">
+            <div class="section-label">Bien-être & Santé</div>
+            <h2 class="section-title">Équilibre corps & esprit</h2>
+            <p>Des pratiques ancestrales japonaises pour retrouver l'harmonie et prendre soin de soi au quotidien.</p>
+        </div>
+    </div>
+
+    <section class="courses-section">
+        <div class="container">
+            <div class="courses-grid grid-2">
+                <a href="/cours/shiatsu/" class="course-card-wrapper">
+                <div class="course-card fade-in fade-in-delay-1">
+                    <div class="course-card-img">
+                        <img src="../shiatsu-soin.jpg" alt="Séance de Shiatsu">
+                    </div>
+                    <div class="course-card-body">
+                        <h3>Shiatsu</h3>
+                        <p>Initiation à l'art des pressions digitales sur les méridiens. Séances individuelles et ateliers d'apprentissage des gestes fondamentaux.</p>
+                        <span class="course-card-link">En savoir plus <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+                    </div>
+                </div>
+                </a>
+
+                <a href="/cours/do-in/" class="course-card-wrapper">
+                <div class="course-card fade-in fade-in-delay-2">
+                    <div class="course-card-img">
+                        <img src="../beautiful-japanese-garden.jpg" alt="Jardin japonais — Do-In et sérénité">
+                    </div>
+                    <div class="course-card-body">
+                        <h3>Do-In</h3>
+                        <p>Auto-massage énergétique japonais : étirements, pressions et respirations pour éveiller le corps et apaiser l'esprit chaque matin.</p>
+                        <span class="course-card-link">En savoir plus <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+                    </div>
+                </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ════════════════════════════════════════
+         GASTRONOMIE
+         ════════════════════════════════════════ -->
+    <div class="category-banner fade-in" id="gastronomie">
+        <img src="../close-up-japanese-street-food-shop.jpg" alt="Cuisine japonaise — Gastronomie">
+        <div class="category-banner-content">
+            <div class="section-label">Gastronomie</div>
+            <h2 class="section-title">La cuisine comme art de vivre</h2>
+            <p>Découvrez l'équilibre, la saisonnalité et l'esthétique de la cuisine japonaise à travers des ateliers gourmands.</p>
+        </div>
+    </div>
+
+    <section class="courses-section">
+        <div class="container">
+            <div class="courses-grid">
+                <a href="/cours/teishoku/" class="course-card-wrapper">
+                <div class="course-card fade-in fade-in-delay-1">
+                    <div class="course-card-img">
+                        <img src="../teishoku-repas.jpg" alt="Teishoku — repas équilibré">
+                    </div>
+                    <div class="course-card-body">
+                        <h3>Teishoku</h3>
+                        <p>Le repas équilibré japonais par excellence : apprendre à composer un plateau harmonieux alliant goût, nutrition et esthétique.</p>
+                        <span class="course-card-link">En savoir plus <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+                    </div>
+                </div>
+                </a>
+
+                <a href="/cours/art-du-bento/" class="course-card-wrapper">
+                <div class="course-card fade-in fade-in-delay-2">
+                    <div class="course-card-img">
+                        <img src="../bento-art.jpg" alt="Art du Bento">
+                    </div>
+                    <div class="course-card-body">
+                        <h3>L'art du Bento</h3>
+                        <p>Créer un bento équilibré et esthétique : techniques de découpe, composition des couleurs et astuces d'organisation.</p>
+                        <span class="course-card-link">En savoir plus <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+                    </div>
+                </div>
+                </a>
+
+                <a href="/cours/shojin-ryori/" class="course-card-wrapper">
+                <div class="course-card fade-in fade-in-delay-3">
+                    <div class="course-card-img">
+                        <img src="../beautiful-japanese-garden.jpg" alt="Jardin zen — Shojin Ryori, cuisine des temples">
+                    </div>
+                    <div class="course-card-body">
+                        <h3>Shojin Ryori</h3>
+                        <p>La cuisine végétale des temples bouddhistes : simplicité, saisonnalité et pleine conscience dans chaque préparation.</p>
+                        <span class="course-card-link">En savoir plus <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+                    </div>
+                </div>
+                </a>
+
+                <a href="/cours/cuisine-express/" class="course-card-wrapper">
+                <div class="course-card fade-in fade-in-delay-1">
+                    <div class="course-card-img">
+                        <img src="../holiday-street-sign-osaka-shopping.jpg" alt="Rue animée d'Osaka — Cuisine express">
+                    </div>
+                    <div class="course-card-body">
+                        <h3>Cuisine express japonaise</h3>
+                        <p>Des recettes rapides et authentiques pour intégrer les saveurs japonaises dans votre quotidien sans y passer des heures.</p>
+                        <span class="course-card-link">En savoir plus <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+                    </div>
+                </div>
+                </a>
+
+                <a href="/cours/plats-iconiques/" class="course-card-wrapper">
+                <div class="course-card fade-in fade-in-delay-2">
+                    <div class="course-card-img">
+                        <img src="../close-up-japanese-street-food-shop.jpg" alt="Street food japonais — Plats iconiques">
+                    </div>
+                    <div class="course-card-body">
+                        <h3>Plats iconiques japonais</h3>
+                        <p>Ramen, gyoza, okonomiyaki, tonkatsu... Maîtrisez les grands classiques de la cuisine japonaise populaire.</p>
+                        <span class="course-card-link">En savoir plus <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+                    </div>
+                </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ════════════════════════════════════════
+         VOYAGE — IMMERSION TOTALE
+         ════════════════════════════════════════ -->
+    <section class="voyage-hero" id="voyage">
+        <div class="voyage-hero-bg">
+            <img src="../cherry-blossoms-spring-chureito-pagoda-fuji-mountain-japan.jpg" alt="Mont Fuji et cerisiers en fleurs">
+        </div>
+        <div class="container">
+            <div class="voyage-hero-content fade-in">
+                <div class="section-label">Voyage</div>
+                <h2 class="section-title">L'expérience immersion totale</h2>
+                <p>Trois semaines pour vivre le Japon de l'intérieur, bien au-delà du tourisme. Un voyage qui transforme.</p>
+                <a href="/cours/voyage-immersion/" class="btn btn-ghost-white" style="margin-top: 28px;">Découvrir le programme</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="voyage-steps">
+        <div class="voyage-steps-grid">
+            <!-- Semaine 1 -->
+            <div class="voyage-step-card fade-in">
+                <div class="voyage-step-card-img">
+                    <img src="../matsumoto-castle-osaka-japan.jpg" alt="Château de Matsumoto — Immersion au Japon">
+                </div>
+            </div>
+            <div class="voyage-step-card fade-in fade-in-delay-1">
+                <div class="voyage-step-card-body">
+                    <div class="step-num">Semaine 1</div>
+                    <h3>Immersion à la Minka</h3>
+                    <p>Hébergement au cœur de notre demeure ancestrale. Participation à la vie de la communauté, cours de cuisine avec les produits du jardin, initiation aux arts martiaux dans le dojo de la maison, et participation à la culture du riz ou à l'entretien du patrimoine.</p>
+                </div>
+            </div>
+
+            <!-- Semaines 2 & 3 -->
+            <div class="voyage-step-card fade-in">
+                <div class="voyage-step-card-body">
+                    <div class="step-num">Semaines 2 & 3</div>
+                    <h3>Exploration hors des sentiers battus</h3>
+                    <p>Itinéraire sur-mesure combinant les lieux iconiques (Kyoto, Nara) et des trésors cachés connus de l'association. Accompagnement ou carnet de route personnalisé basé sur l'esprit Omotenashi (hospitalité).</p>
+                </div>
+            </div>
+            <div class="voyage-step-card fade-in fade-in-delay-1">
+                <div class="voyage-step-card-img">
+                    <img src="../fushimi-inari-shrine-kyoto-japan.jpg" alt="Fushimi Inari — Exploration du Japon">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="voyage-solidaire">
+        <div class="container">
+            <div class="voyage-solidaire-inner fade-in">
+                <div class="section-label">Voyager solidaire</div>
+                <h2 class="section-title">Le « Plus » Solidaire</h2>
+                <p>Ce séjour n'est pas qu'un voyage, c'est un acte de soutien. Une part importante du coût est un don direct pour le programme Kizuna (défiscalisable).</p>
+                <a href="mailto:contact@assokiraku.fr?subject=Voyage%20Immersion" class="btn btn-ghost-white">En savoir plus</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ════════════════════════════════════════
+         CTA SECTION
+         ════════════════════════════════════════ -->
+    <section class="cta-section">
+        <div class="container fade-in">
+            <div class="section-label">Rejoignez-nous</div>
+            <h2 class="section-title">Envie de participer ?</h2>
+            <p>Contactez-nous pour connaître les prochaines dates, les tarifs et les modalités d'inscription.</p>
+            <a href="mailto:contact@assokiraku.fr" class="btn btn-red">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                Nous contacter
+            </a>
+        </div>
+    </section>
+
+    <!-- ════════════════════════════════════════
+         FOOTER
+         ════════════════════════════════════════ -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="footer-logo">
+                        <img src="../logo-kiraku-transparent.png" alt="KIRAKU">
+                        <span class="footer-logo-text">KIRAKU</span>
+                    </div>
+                    <p>Association Loi 1901 — Siège social à Yerres (91), France. Transformer des Minka abandonnées en Lieux de Vie Solidaires pour l'enfance au Japon rural.</p>
+                    <div class="social-links">
+                        <a href="https://www.linkedin.com/company/kiraku-france" target="_blank" rel="noopener" class="social-link" aria-label="LinkedIn">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/>
+                                <rect x="2" y="9" width="4" height="12"/>
+                                <circle cx="4" cy="4" r="2"/>
+                            </svg>
+                        </a>
+                        <a href="https://www.instagram.com/kiraku_france?igsh=OTl6bXU3MTNtMjRz&utm_source=qr" target="_blank" rel="noopener" class="social-link" aria-label="Instagram">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+                                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
+                                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+                            </svg>
+                        </a>
+                        <a href="https://www.facebook.com/people/Kiraku-Association-franco-japonaise/61574390782088/" target="_blank" rel="noopener" class="social-link" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+                    </div>
+                </div>
+
+                <div>
+                    <h4>Navigation</h4>
+                    <ul class="footer-links">
+                        <li><a href="/">Accueil</a></li>
+                        <li><a href="/cours-ateliers/">Cours & Ateliers</a></li>
+                        <li><a href="/entreprise/">Entreprise</a></li>
+                        <li><a href="/#engagement">S'engager</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4>Contact</h4>
+                    <ul class="footer-links">
+                        <li><a href="mailto:contact@assokiraku.fr">contact@assokiraku.fr</a></li>
+                        <li>75011 Paris & 91330 Yerres</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <span>&copy; 2026 KIRAKU 喜楽 — Tous droits réservés</span>
+                <div class="footer-bottom-links">
+                    <a href="/mentions-legales/">Mentions légales</a>
+                    <a href="/politique-confidentialite/">Politique de confidentialité</a>
+                </div>
+            
+                <span style="font-size:0.75rem;color:rgba(255,255,255,0.35);margin-top:8px;display:block;">Créé par <a href="https://www.shorai-group.com" target="_blank" rel="noopener" style="color:rgba(255,255,255,0.5);text-decoration:underline;">shōrAI Consulting</a></span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ════════════════════════════════════════
+         SCRIPTS
+         ════════════════════════════════════════ -->
+    <script>
+        const toggle = document.getElementById('mobileToggle');
+        const nav = document.getElementById('mainNav');
+        toggle.addEventListener('click', () => {
+            nav.classList.toggle('active');
+            toggle.classList.toggle('active');
+        });
+
+        nav.querySelectorAll('.nav-link').forEach(link => {
+            link.addEventListener('click', () => {
+                nav.classList.remove('active');
+                toggle.classList.remove('active');
+            });
+        });
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.15, rootMargin: '0px 0px -40px 0px' });
+
+        document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+    </script>
+
+</body>
+</html>

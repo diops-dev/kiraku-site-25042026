@@ -1,0 +1,697 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Plats Iconiques Japonais — Ramen, Gyoza, Katsu | KIRAKU 喜楽</title>
+    <meta name="description" content="Apprenez à cuisiner les grands classiques japonais : ramen, gyoza, katsu curry et plus encore. Ateliers de cuisine japonaise à Paris et Yerres.">
+    <meta name="keywords" content="ramen, gyoza, katsu, cuisine japonaise, plats japonais, atelier cuisine">
+    <link rel="canonical" href="https://assokiraku.fr/cours/plats-iconiques/">
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Plats Iconiques Japonais — Ramen, Gyoza, Katsu | KIRAKU 喜楽">
+    <meta property="og:description" content="Apprenez à cuisiner les grands classiques japonais : ramen, gyoza, katsu curry et plus encore. Ateliers de cuisine japonaise à Paris et Yerres.">
+    <meta property="og:url" content="https://assokiraku.fr/cours/plats-iconiques/">
+    <meta property="og:image" content="https://assokiraku.fr/hero-minka.jpg">
+    <meta property="og:site_name" content="KIRAKU 喜楽">
+    <meta property="og:locale" content="fr_FR">
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Plats Iconiques Japonais — Ramen, Gyoza, Katsu | KIRAKU 喜楽">
+    <meta name="twitter:description" content="Apprenez à cuisiner les grands classiques japonais : ramen, gyoza, katsu curry et plus encore. Ateliers de cuisine japonaise à Paris et Yerres.">
+    <meta name="twitter:image" content="https://assokiraku.fr/hero-minka.jpg">
+    <link rel="icon" type="image/x-icon" href="../../favicon.ico">
+    <link rel="icon" type="image/png" sizes="32x32" href="../../favicon-32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="../../favicon-16.png">
+    <link rel="apple-touch-icon" href="../../logo-kiraku-transparent.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700;900&display=swap" rel="stylesheet">
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        :root {
+            --navy: #1A3B61; --navy-dark: #142E4C; --red: #BC002D; --red-hover: #A00027;
+            --brown: #9C6B51; --brown-light: #B07D65; --grey-light: #F7F7F7;
+            --white: #FFFFFF; --text-dark: #2C2C2C; --text-muted: #6B7280;
+            --shadow-sm: 0 1px 3px rgba(0,0,0,0.08); --shadow-md: 0 4px 16px rgba(0,0,0,0.10);
+            --shadow-lg: 0 8px 32px rgba(0,0,0,0.12);
+            --radius: 8px; --radius-lg: 16px;
+            --transition: 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        html { scroll-behavior: smooth; font-size: 16px; }
+        body {
+            font-family: 'Lato', -apple-system, BlinkMacSystemFont, sans-serif;
+            color: var(--text-dark); background: var(--white);
+            line-height: 1.7; -webkit-font-smoothing: antialiased; overflow-x: hidden;
+        }
+        img { max-width: 100%; height: auto; display: block; }
+        a { text-decoration: none; color: inherit; transition: color var(--transition); }
+        .container { width: 100%; max-width: 1200px; margin: 0 auto; padding: 0 24px; }
+        h1, h2, h3, h4 { line-height: 1.2; }
+
+        /* BUTTONS */
+        .btn {
+            display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+            font-family: 'Lato', sans-serif; font-weight: 700; font-size: 0.95rem;
+            letter-spacing: 0.5px; padding: 14px 32px; border-radius: 50px;
+            border: 2px solid transparent; cursor: pointer;
+            transition: all var(--transition); text-align: center;
+        }
+        .btn-red { background: var(--red); color: var(--white); border-color: var(--red); }
+        .btn-red:hover { background: var(--red-hover); border-color: var(--red-hover); transform: translateY(-2px); box-shadow: 0 6px 20px rgba(188,0,45,0.3); }
+        .btn-ghost-navy { background: transparent; color: var(--navy); border-color: var(--navy); }
+        .btn-ghost-navy:hover { background: var(--navy); color: var(--white); }
+
+        /* HEADER */
+        .header {
+            position: fixed; top: 0; left: 0; right: 0; z-index: 1000;
+            background: var(--navy); box-shadow: 0 2px 12px rgba(0,0,0,0.2);
+        }
+        .header-inner { display: flex; align-items: center; justify-content: space-between; height: 72px; }
+        .logo { display: flex; align-items: center; gap: 12px; }
+        .logo img { height: 48px; width: auto; }
+        .logo-text { color: var(--white); font-size: 1.3rem; font-weight: 900; letter-spacing: 3px; }
+        .nav { display: flex; align-items: center; gap: 8px; }
+        .nav-link {
+            color: rgba(255,255,255,0.8); font-size: 0.9rem; font-weight: 600;
+            padding: 8px 18px; border-radius: 6px; transition: all var(--transition); letter-spacing: 0.3px;
+        }
+        .nav-link:hover { color: var(--white); background: rgba(255,255,255,0.08); }
+        .nav .btn-red { padding: 10px 24px; font-size: 0.85rem; }
+        .mobile-toggle { display: none; background: none; border: none; cursor: pointer; padding: 8px; }
+        .mobile-toggle span { display: block; width: 24px; height: 2px; background: var(--white); margin: 6px 0; border-radius: 2px; }
+
+        /* PAGE HERO */
+        .page-hero {
+            padding-top: 72px; min-height: 55vh; display: flex; align-items: center;
+            position: relative; overflow: hidden; background: #000;
+        }
+        .page-hero-bg { position: absolute; inset: 0; }
+        .page-hero-bg img { width: 100%; height: 100%; object-fit: cover; opacity: 0.45; }
+        .page-hero::after {
+            content: ''; position: absolute; inset: 0;
+            background: linear-gradient(180deg, rgba(0,0,0,0.2) 0%, rgba(26,59,97,0.65) 100%); z-index: 1;
+        }
+        .page-hero-inner { position: relative; z-index: 2; padding: 80px 0 80px; max-width: 700px; }
+        .page-hero .breadcrumb {
+            font-size: 0.8rem; color: rgba(255,255,255,0.6); margin-bottom: 20px;
+        }
+        .page-hero .breadcrumb a { color: rgba(255,255,255,0.6); }
+        .page-hero .breadcrumb a:hover { color: var(--white); }
+        .page-hero .tag {
+            display: inline-block; font-size: 0.65rem; font-weight: 700; letter-spacing: 1.5px;
+            text-transform: uppercase; color: var(--white); background: var(--red);
+            padding: 5px 14px; border-radius: 50px; margin-bottom: 20px;
+        }
+        .page-hero h1 {
+            font-size: clamp(2rem, 5vw, 3.2rem); font-weight: 900; line-height: 1.1;
+            margin-bottom: 20px; color: var(--white);
+        }
+        .page-hero p {
+            font-size: 1.15rem; font-weight: 300; line-height: 1.8;
+            color: rgba(255,255,255,0.85); margin-bottom: 32px;
+        }
+
+        /* DETAIL SECTIONS */
+        .detail-section { padding: 80px 0; }
+        .detail-block { max-width: 760px; margin: 0 auto; }
+        .detail-block h2 {
+            font-size: 1.5rem; font-weight: 900; color: var(--navy);
+            margin-bottom: 20px; padding-bottom: 16px;
+            border-bottom: 2px solid var(--grey-light);
+        }
+        .detail-text {
+            font-size: 1rem; line-height: 1.9; color: var(--text-dark); font-weight: 300;
+        }
+        .detail-text strong { font-weight: 700; color: var(--text-dark); }
+        .detail-text ul {
+            list-style: none; margin: 16px 0; padding: 0;
+        }
+        .detail-text ul li {
+            padding: 10px 0 10px 28px; position: relative;
+            border-bottom: 1px solid #F0F0F0;
+        }
+        .detail-text ul li:last-child { border-bottom: none; }
+        .detail-text ul li::before {
+            content: ''; position: absolute; left: 0; top: 18px;
+            width: 8px; height: 8px; border-radius: 50%; background: var(--red);
+        }
+        /* INSCRIPTION FORM */
+        .inscription-section {
+            padding: 80px 0; text-align: left;
+            background: var(--navy); color: var(--white);
+        }
+        .inscription-section .container { max-width: 680px; }
+        .inscription-section h2 {
+            font-size: clamp(1.6rem, 4vw, 2.2rem); font-weight: 900;
+            margin-bottom: 8px; text-align: center; color: var(--white);
+        }
+        .inscription-section .form-subtitle {
+            text-align: center; color: rgba(255,255,255,0.65);
+            font-weight: 300; font-size: 1.05rem; margin-bottom: 36px; line-height: 1.7;
+        }
+        .inscription-section .form-row {
+            display: grid; grid-template-columns: 1fr 1fr; gap: 16px;
+        }
+        .inscription-section .form-group {
+            margin-bottom: 20px;
+        }
+        .inscription-section label {
+            display: block; font-size: 0.85rem; font-weight: 700;
+            margin-bottom: 6px; color: rgba(255,255,255,0.85);
+            text-transform: uppercase; letter-spacing: 0.5px;
+        }
+        .inscription-section input[type="text"],
+        .inscription-section input[type="email"],
+        .inscription-section input[type="tel"] {
+            width: 100%; padding: 12px 16px; border: 1px solid rgba(255,255,255,0.2);
+            border-radius: 8px; font-size: 1rem; font-family: 'Lato', sans-serif;
+            background: rgba(255,255,255,0.08); color: var(--white);
+            transition: border-color 0.3s, background 0.3s;
+            box-sizing: border-box;
+        }
+        .inscription-section input:focus {
+            outline: none; border-color: var(--red);
+            background: rgba(255,255,255,0.12);
+        }
+        .inscription-section input::placeholder { color: rgba(255,255,255,0.35); }
+        .inscription-section .error-msg {
+            color: #ff6b6b; font-size: 0.82rem; margin-top: 4px; font-weight: 400;
+        }
+        .inscription-section .has-error input {
+            border-color: #ff6b6b;
+        }
+        /* Checkbox families */
+        .interest-group { margin-bottom: 20px; }
+        .interest-group-title {
+            font-size: 0.9rem; font-weight: 700; color: rgba(255,255,255,0.9);
+            margin-bottom: 10px; padding-bottom: 6px;
+            border-bottom: 1px solid rgba(255,255,255,0.15);
+        }
+        .interest-options {
+            display: flex; flex-wrap: wrap; gap: 8px;
+        }
+        .interest-option {
+            position: relative;
+        }
+        .interest-option input[type="checkbox"] {
+            position: absolute; opacity: 0; width: 0; height: 0;
+        }
+        .interest-option label {
+            display: inline-block; padding: 8px 16px;
+            background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.2);
+            border-radius: 20px; cursor: pointer; font-size: 0.88rem;
+            font-weight: 400; text-transform: none; letter-spacing: 0;
+            color: rgba(255,255,255,0.75); transition: all 0.25s;
+            margin-bottom: 0; user-select: none;
+        }
+        .interest-option input:checked + label {
+            background: var(--red); border-color: var(--red);
+            color: var(--white); font-weight: 700;
+        }
+        .interest-option label:hover {
+            background: rgba(255,255,255,0.15); border-color: rgba(255,255,255,0.4);
+        }
+        .interest-option input:checked + label:hover {
+            background: #a30026;
+        }
+        .form-submit-btn {
+            display: inline-flex; align-items: center; gap: 10px;
+            padding: 16px 40px; background: var(--red); color: var(--white);
+            border: none; border-radius: 8px; font-size: 1rem; font-weight: 700;
+            cursor: pointer; font-family: 'Lato', sans-serif;
+            transition: background 0.3s, transform 0.2s;
+            margin-top: 12px; width: 100%; justify-content: center;
+        }
+        .form-submit-btn:hover { background: #a30026; transform: translateY(-1px); }
+        .form-success-inscription {
+            text-align: center; padding: 48px 24px;
+        }
+        .form-success-inscription .success-check {
+            width: 64px; height: 64px; border-radius: 50%;
+            background: var(--red); color: var(--white);
+            display: flex; align-items: center; justify-content: center;
+            font-size: 28px; margin: 0 auto 20px;
+        }
+        .form-success-inscription h3 {
+            font-size: 1.4rem; font-weight: 900; color: var(--white); margin-bottom: 12px;
+        }
+        .form-success-inscription p {
+            color: rgba(255,255,255,0.7); font-weight: 300;
+            max-width: 420px; margin: 0 auto 24px; line-height: 1.7;
+        }
+        .btn-back-inscription {
+            display: inline-block; padding: 12px 28px;
+            background: rgba(255,255,255,0.12); color: var(--white);
+            border-radius: 8px; text-decoration: none; font-weight: 700;
+            transition: background 0.3s;
+        }
+        .btn-back-inscription:hover { background: rgba(255,255,255,0.2); }
+        @media (max-width: 768px) {
+            .inscription-section .form-row { grid-template-columns: 1fr; }
+        }
+
+
+        /* FOOTER */
+        .footer {
+            background: var(--navy-dark); color: rgba(255,255,255,0.6); padding: 64px 0 0;
+        }
+        .footer-grid {
+            display: grid; grid-template-columns: 1.5fr 1fr 1fr; gap: 48px;
+            padding-bottom: 48px; border-bottom: 1px solid rgba(255,255,255,0.08);
+        }
+        .footer-logo { display: flex; align-items: center; gap: 12px; margin-bottom: 20px; }
+        .footer-logo img { height: 40px; }
+        .footer-logo-text { color: var(--white); font-size: 1.2rem; font-weight: 900; letter-spacing: 3px; }
+        .footer h4 {
+            color: var(--white); font-size: 0.85rem; font-weight: 700;
+            letter-spacing: 2px; text-transform: uppercase; margin-bottom: 20px;
+        }
+        .footer-links { list-style: none; }
+        .footer-links li { margin-bottom: 10px; }
+        .footer-links a { color: rgba(255,255,255,0.5); font-size: 0.9rem; transition: color var(--transition); }
+        .footer-links a:hover { color: rgba(255,255,255,0.9); }
+        .social-links { display: flex; gap: 12px; margin-top: 24px; }
+        .social-link {
+            width: 40px; height: 40px; border-radius: 50%;
+            border: 1px solid rgba(255,255,255,0.15);
+            display: flex; align-items: center; justify-content: center;
+            transition: all var(--transition);
+        }
+        .social-link:hover { background: rgba(255,255,255,0.1); border-color: rgba(255,255,255,0.3); }
+        .social-link svg { width: 18px; height: 18px; }
+        .footer-bottom {
+            padding: 24px 0; display: flex; align-items: center; justify-content: space-between;
+            font-size: 0.8rem; color: rgba(255,255,255,0.4);
+        }
+        .footer-bottom-links { display: flex; gap: 24px; }
+        .footer-bottom-links a { font-size: 0.8rem; }
+        .footer-bottom-links a:hover { color: rgba(255,255,255,0.7); }
+
+        /* RESPONSIVE */
+        @media (max-width: 768px) {
+            .nav { display: none; }
+            .nav.active {
+                display: flex; flex-direction: column; position: fixed;
+                top: 72px; left: 0; right: 0; background: var(--navy);
+                padding: 24px; gap: 8px; box-shadow: 0 8px 24px rgba(0,0,0,0.3);
+                animation: slideDown 0.3s ease;
+            }
+            @keyframes slideDown { from { opacity: 0; transform: translateY(-10px); } to { opacity: 1; transform: translateY(0); } }
+            .nav.active .nav-link { padding: 14px 18px; font-size: 1rem; }
+            .nav.active .btn-red { margin-top: 8px; width: 100%; }
+            .mobile-toggle { display: block; }
+            .page-hero { min-height: 45vh; }
+            .footer-grid { grid-template-columns: 1fr; gap: 40px; }
+            .footer-bottom { flex-direction: column; gap: 12px; text-align: center; }
+        }
+        @media (max-width: 480px) {
+            .page-hero h1 { font-size: 1.8rem; }
+        }
+
+        /* ANIMATIONS */
+        .fade-in { opacity: 0; transform: translateY(30px); transition: opacity 0.7s ease, transform 0.7s ease; }
+        .fade-in.visible { opacity: 1; transform: translateY(0); }
+        .fade-in-delay-1 { transition-delay: 0.1s; }
+        .fade-in-delay-2 { transition-delay: 0.2s; }
+        .fade-in-delay-3 { transition-delay: 0.3s; }
+        .fade-in-delay-4 { transition-delay: 0.4s; }
+
+    </style>
+
+    <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "Course",
+  "name": "Plats Iconiques Japonais",
+  "description": "Apprenez à cuisiner les grands classiques japonais : ramen, gyoza, katsu curry et plus encore. Ateliers de cuisine japonaise à Paris et Yerres.",
+  "url": "https://assokiraku.fr/cours/plats-iconiques/",
+  "provider": {
+    "@type": "Organization",
+    "name": "KIRAKU 喜楽",
+    "url": "https://assokiraku.fr"
+  },
+  "inLanguage": "fr",
+  "availableLanguage": "fr",
+  "locationCreated": {
+    "@type": "Place",
+    "name": "KIRAKU",
+    "address": [
+      {
+        "@type": "PostalAddress",
+        "addressLocality": "Paris",
+        "postalCode": "75011",
+        "addressCountry": "FR"
+      },
+      {
+        "@type": "PostalAddress",
+        "addressLocality": "Yerres",
+        "postalCode": "91330",
+        "addressCountry": "FR"
+      }
+    ]
+  }
+}</script>
+</head>
+<body>
+
+    <header class="header">
+        <div class="container header-inner">
+            <a href="/" class="logo">
+                <img src="../../logo-kiraku-transparent.png" alt="KIRAKU Logo">
+                <span class="logo-text">KIRAKU</span>
+            </a>
+            <button class="mobile-toggle" id="mobileToggle" aria-label="Menu">
+                <span></span><span></span><span></span>
+            </button>
+            <nav class="nav" id="mainNav">
+                <a href="/" class="nav-link">Accueil</a>
+                <a href="/cours-ateliers/" class="nav-link">Cours & Ateliers</a>
+                <a href="/entreprise/" class="nav-link">Entreprise</a>
+                <a href="/#engagement" class="nav-link">Agir</a>
+                <a href="/contact/" class="nav-link">Contact</a>
+                <a href="https://www.helloasso.com/associations/kiraku/formulaires/1" target="_blank" rel="noopener" class="btn btn-red">Faire un Don</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="page-hero">
+        <div class="page-hero-bg">
+            <img src="../../plats-iconiques-ramen.jpg" alt="Plats iconiques japonais — ramen">
+        </div>
+        <div class="container">
+            <div class="page-hero-inner fade-in">
+                <div class="breadcrumb">
+                    <a href="/cours-ateliers/">Cours & Ateliers</a> &rsaquo; Gastronomie
+                </div>
+                <span class="tag">Grands classiques</span>
+                <h1>Plats Iconiques Japonais</h1>
+                <p>Ramen, gyoza, okonomiyaki, tonkatsu... Maîtrisez les grands classiques de la cuisine japonaise populaire.</p>
+                
+            <a href="#inscription" class="btn btn-red">S'inscrire</a>
+        </div>
+    </section>
+
+    <section class="detail-section" style="">
+        <div class="container">
+            <div class="detail-block fade-in fade-in-delay-1">
+                <h2>Les plats qui ont conquis le monde</h2>
+                <div class="detail-text">Ces recettes sont nées dans les rues et les petits restaurants populaires du Japon. Elles sont devenues iconiques parce qu'elles sont à la fois réconfortantes, généreuses et techniquement fascinantes. Chaque atelier se concentre sur un plat emblématique.</div>
+            </div>
+        </div>
+    </section>
+    <section class="detail-section" style="background: var(--grey-light);">
+        <div class="container">
+            <div class="detail-block fade-in fade-in-delay-2">
+                <h2>Les classiques au programme</h2>
+                <div class="detail-text"><ul><li><strong>Ramen</strong> — Bouillon (tonkotsu, shoyu, miso), nouilles, garnitures, œuf mariné</li><li><strong>Gyoza</strong> — Pâte maison, farce, technique de pliage et cuisson croustillante</li><li><strong>Okonomiyaki</strong> — La « crêpe » d'Osaka : recette, technique, sauces</li><li><strong>Tonkatsu & Karaage</strong> — Panure panko et poulet frit croustillant</li></ul></div>
+            </div>
+        </div>
+    </section>
+    <section class="detail-section" style="">
+        <div class="container">
+            <div class="detail-block fade-in fade-in-delay-3">
+                <h2>Format</h2>
+                <div class="detail-text">Ateliers thématiques de <strong>2h30 à 3h</strong>, chaque session se concentre sur 1 à 2 plats. Dégustation collective pour finir en beauté.</div>
+            </div>
+        </div>
+    </section>
+
+        <section class="inscription-section" id="inscription">
+        <div class="container fade-in">
+            <h2>Inscription / Pré-inscription</h2>
+            <p class="form-subtitle">Remplissez ce formulaire et nous vous recontacterons avec les prochaines dates et modalités.</p>
+
+            <div id="form-success-msg" class="form-success-inscription" style="display:none;">
+                <div class="success-check">✓</div>
+                <h3>Inscription envoyée !</h3>
+                <p>Merci ! Votre pré-inscription a bien été envoyée. Nous vous recontacterons rapidement avec les prochaines dates et modalités.</p>
+                <a href="/cours-ateliers/" class="btn-back-inscription">&larr; Retour aux Cours &amp; Ateliers</a>
+            </div>
+
+            <form id="inscription-form" action="https://formsubmit.co/contact@assokiraku.fr" method="POST">
+                <!-- FormSubmit config -->
+                <input type="hidden" name="_subject" value="Nouvelle pré-inscription — Site KIRAKU">
+                <input type="hidden" name="_captcha" value="false">
+                <input type="hidden" name="_template" value="table">
+                <input type="hidden" name="_next" value="https://assokiraku.fr/cours/plats-iconiques/?success=1">
+                <input type="text" name="_honey" style="display:none">
+                <div class="form-row">
+                    <div class="form-group" id="grp-nom">
+                        <label for="ins-nom">Nom *</label>
+                        <input type="text" id="ins-nom" name="nom" placeholder="Votre nom" required>
+                        <div class="error-msg" id="err-nom"></div>
+                    </div>
+                    <div class="form-group" id="grp-prenom">
+                        <label for="ins-prenom">Prénom *</label>
+                        <input type="text" id="ins-prenom" name="prenom" placeholder="Votre prénom" required>
+                        <div class="error-msg" id="err-prenom"></div>
+                    </div>
+                </div>
+
+                <div class="form-group" id="grp-email">
+                    <label for="ins-email">Email *</label>
+                    <input type="email" id="ins-email" name="email" placeholder="votre@email.com" required>
+                    <div class="error-msg" id="err-email"></div>
+                </div>
+
+                <div class="form-group" id="grp-tel">
+                    <label for="ins-tel">Téléphone portable *</label>
+                    <input type="tel" id="ins-tel" name="telephone" placeholder="06 12 34 56 78" required>
+                    <div class="error-msg" id="err-tel"></div>
+                </div>
+
+                        <div class="form-group">
+                            <label>Intérêts *</label>
+                            <div class="interest-group">
+                                <div class="interest-group-title">🗾 Langue japonaise</div>
+                                <div class="interest-options">
+                            <div class="interest-option">
+                                <input type="checkbox" id="int-japonais-paris" name="interets" value="Japonais — Présentiel Paris">
+                                <label for="int-japonais-paris">Japonais — Présentiel Paris</label>
+                            </div>
+                            <div class="interest-option">
+                                <input type="checkbox" id="int-japonais-yerres" name="interets" value="Japonais — Présentiel Yerres">
+                                <label for="int-japonais-yerres">Japonais — Présentiel Yerres</label>
+                            </div>
+                            <div class="interest-option">
+                                <input type="checkbox" id="int-japonais-enligne" name="interets" value="Japonais — En ligne">
+                                <label for="int-japonais-enligne">Japonais — En ligne</label>
+                            </div>
+                            <div class="interest-option">
+                                <input type="checkbox" id="int-ateliers-voyage" name="interets" value="Ateliers Voyage">
+                                <label for="int-ateliers-voyage">Ateliers Voyage</label>
+                            </div>
+                                </div>
+                            </div>
+                            <div class="interest-group">
+                                <div class="interest-group-title">🎨 Arts traditionnels &amp; Do</div>
+                                <div class="interest-options">
+                            <div class="interest-option">
+                                <input type="checkbox" id="int-the-japonais" name="interets" value="Thé japonais">
+                                <label for="int-the-japonais">Thé japonais</label>
+                            </div>
+                            <div class="interest-option">
+                                <input type="checkbox" id="int-shodo" name="interets" value="Shodō — Calligraphie">
+                                <label for="int-shodo">Shodō — Calligraphie</label>
+                            </div>
+                            <div class="interest-option">
+                                <input type="checkbox" id="int-origami" name="interets" value="Origami">
+                                <label for="int-origami">Origami</label>
+                            </div>
+                            <div class="interest-option">
+                                <input type="checkbox" id="int-ikebana" name="interets" value="Ikebana">
+                                <label for="int-ikebana">Ikebana</label>
+                            </div>
+                            <div class="interest-option">
+                                <input type="checkbox" id="int-kintsugi" name="interets" value="Kintsugi">
+                                <label for="int-kintsugi">Kintsugi</label>
+                            </div>
+                                </div>
+                            </div>
+                            <div class="interest-group">
+                                <div class="interest-group-title">🥋 Bien-être &amp; Santé</div>
+                                <div class="interest-options">
+                            <div class="interest-option">
+                                <input type="checkbox" id="int-shiatsu" name="interets" value="Shiatsu">
+                                <label for="int-shiatsu">Shiatsu</label>
+                            </div>
+                            <div class="interest-option">
+                                <input type="checkbox" id="int-do-in" name="interets" value="Do-In">
+                                <label for="int-do-in">Do-In</label>
+                            </div>
+                                </div>
+                            </div>
+                            <div class="interest-group">
+                                <div class="interest-group-title">🍜 Gastronomie</div>
+                                <div class="interest-options">
+                            <div class="interest-option">
+                                <input type="checkbox" id="int-teishoku" name="interets" value="Teishoku">
+                                <label for="int-teishoku">Teishoku</label>
+                            </div>
+                            <div class="interest-option">
+                                <input type="checkbox" id="int-art-du-bento" name="interets" value="Art du Bento">
+                                <label for="int-art-du-bento">Art du Bento</label>
+                            </div>
+                            <div class="interest-option">
+                                <input type="checkbox" id="int-shojin-ryori" name="interets" value="Shōjin Ryōri">
+                                <label for="int-shojin-ryori">Shōjin Ryōri</label>
+                            </div>
+                            <div class="interest-option">
+                                <input type="checkbox" id="int-cuisine-express" name="interets" value="Cuisine express">
+                                <label for="int-cuisine-express">Cuisine express</label>
+                            </div>
+                            <div class="interest-option">
+                                <input type="checkbox" id="int-plats-iconiques" name="interets" value="Plats iconiques" checked>
+                                <label for="int-plats-iconiques">Plats iconiques</label>
+                            </div>
+                                </div>
+                            </div>
+                            <div class="interest-group">
+                                <div class="interest-group-title">✈️ Voyage</div>
+                                <div class="interest-options">
+                            <div class="interest-option">
+                                <input type="checkbox" id="int-voyage-immersion" name="interets" value="Voyage immersion">
+                                <label for="int-voyage-immersion">Voyage immersion</label>
+                            </div>
+                                </div>
+                            </div>
+                        </div>
+
+                <button type="submit" class="form-submit-btn">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2L11 13"/><path d="M22 2L15 22 11 13 2 9l20-7z"/></svg>
+                    Envoyer ma pré-inscription
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <div class="footer-logo">
+                        <img src="../../logo-kiraku-transparent.png" alt="KIRAKU">
+                        <span class="footer-logo-text">KIRAKU</span>
+                    </div>
+                    <p>Association Loi 1901 — Si&egrave;ge social &agrave; Yerres (91), France.</p>
+                    <div class="social-links">
+                        <a href="https://www.linkedin.com/company/kiraku-france" target="_blank" rel="noopener" class="social-link" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></a>
+                        <a href="https://www.instagram.com/kiraku_france?igsh=OTl6bXU3MTNtMjRz&utm_source=qr" target="_blank" rel="noopener" class="social-link" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a>
+                        <a href="https://www.facebook.com/people/Kiraku-Association-franco-japonaise/61574390782088/" target="_blank" rel="noopener" class="social-link" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+                    </div>
+                </div>
+                <div>
+                    <h4>Navigation</h4>
+                    <ul class="footer-links">
+                        <li><a href="/">Accueil</a></li>
+                        <li><a href="/cours-ateliers/">Cours & Ateliers</a></li>
+                        <li><a href="/entreprise/">Entreprise</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Contact</h4>
+                    <ul class="footer-links">
+                        <li><a href="mailto:contact@assokiraku.fr">contact@assokiraku.fr</a></li>
+                        <li>75011 Paris &amp; 91330 Yerres</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <span>&copy; 2026 KIRAKU 喜楽 — Tous droits r&eacute;serv&eacute;s</span>
+                <div class="footer-bottom-links">
+                    <a href="/mentions-legales/">Mentions l&eacute;gales</a>
+                    <a href="/politique-confidentialite/">Politique de confidentialit&eacute;</a>
+                </div>
+            
+                <span style="font-size:0.75rem;color:rgba(255,255,255,0.35);margin-top:8px;display:block;">Créé par <a href="https://www.shorai-group.com" target="_blank" rel="noopener" style="color:rgba(255,255,255,0.5);text-decoration:underline;">shōrAI Consulting</a></span>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const toggle = document.getElementById('mobileToggle');
+        const nav = document.getElementById('mainNav');
+        toggle.addEventListener('click', () => { nav.classList.toggle('active'); });
+        nav.querySelectorAll('.nav-link').forEach(l => l.addEventListener('click', () => nav.classList.remove('active')));
+        const obs = new IntersectionObserver(entries => {
+            entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); obs.unobserve(e.target); } });
+        }, { threshold: 0.15, rootMargin: '0px 0px -40px 0px' });
+        document.querySelectorAll('.fade-in').forEach(el => obs.observe(el));
+    
+    </script>
+
+    <script>
+    // Check if returning from successful submission
+    if (window.location.search.indexOf('success=1') > -1) {
+        document.addEventListener('DOMContentLoaded', function() {
+            var form = document.getElementById('inscription-form');
+            var successMsg = document.getElementById('form-success-msg');
+            var subtitle = document.querySelector('.inscription-section .form-subtitle');
+            if (form) form.style.display = 'none';
+            if (subtitle) subtitle.style.display = 'none';
+            if (successMsg) successMsg.style.display = 'block';
+            var el = document.getElementById('inscription');
+            if (el) window.scrollTo({ top: el.offsetTop - 80, behavior: 'smooth' });
+            // Clean URL
+            if (window.history.replaceState) {
+                window.history.replaceState({}, '', window.location.pathname);
+            }
+        });
+    }
+
+    // Client-side validation before FormSubmit POST
+    document.addEventListener('DOMContentLoaded', function() {
+        var form = document.getElementById('inscription-form');
+        if (!form) return;
+
+        form.addEventListener('submit', function(e) {
+            // Reset errors
+            ['nom','prenom','email','tel'].forEach(function(f) {
+                var grp = document.getElementById('grp-' + f);
+                var err = document.getElementById('err-' + f);
+                if (grp) grp.classList.remove('has-error');
+                if (err) err.textContent = '';
+            });
+
+            var nom = document.getElementById('ins-nom').value.trim();
+            var prenom = document.getElementById('ins-prenom').value.trim();
+            var email = document.getElementById('ins-email').value.trim();
+            var tel = document.getElementById('ins-tel').value.trim();
+            var ok = true;
+
+            if (!nom) {
+                document.getElementById('grp-nom').classList.add('has-error');
+                document.getElementById('err-nom').textContent = 'Veuillez saisir votre nom';
+                ok = false;
+            }
+            if (!prenom) {
+                document.getElementById('grp-prenom').classList.add('has-error');
+                document.getElementById('err-prenom').textContent = 'Veuillez saisir votre prénom';
+                ok = false;
+            }
+            if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+                document.getElementById('grp-email').classList.add('has-error');
+                document.getElementById('err-email').textContent = 'Veuillez saisir un email valide';
+                ok = false;
+            }
+            var telClean = tel.replace(/[\s.\-]/g, '');
+            if (!/^(?:(?:\+33|0033|0)[67]\d{8})$/.test(telClean)) {
+                document.getElementById('grp-tel').classList.add('has-error');
+                document.getElementById('err-tel').textContent = 'Numéro de portable valide requis (06 ou 07)';
+                ok = false;
+            }
+
+            var checked = document.querySelectorAll('#inscription-form input[name="interets"]:checked');
+            if (checked.length === 0) {
+                alert('Veuillez sélectionner au moins un intérêt.');
+                ok = false;
+            }
+
+            if (!ok) {
+                e.preventDefault();
+            }
+        });
+    });
+    </script>
+</body>
+</html>

@@ -1,0 +1,619 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact — KIRAKU 喜楽 | Nous contacter</title>
+    <meta name="description" content="Contactez KIRAKU pour une question, une inscription aux cours ou un projet de partenariat. Association franco-japonaise à Paris et Yerres.">
+    <meta name="keywords" content="contact KIRAKU, association japonaise Paris, inscription cours japonais">
+    <link rel="canonical" href="https://assokiraku.fr/contact/">
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Contact — KIRAKU 喜楽 | Nous contacter">
+    <meta property="og:description" content="Contactez KIRAKU pour une question, une inscription aux cours ou un projet de partenariat. Association franco-japonaise à Paris et Yerres.">
+    <meta property="og:url" content="https://assokiraku.fr/contact/">
+    <meta property="og:image" content="https://assokiraku.fr/hero-minka.jpg">
+    <meta property="og:site_name" content="KIRAKU 喜楽">
+    <meta property="og:locale" content="fr_FR">
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Contact — KIRAKU 喜楽 | Nous contacter">
+    <meta name="twitter:description" content="Contactez KIRAKU pour une question, une inscription aux cours ou un projet de partenariat. Association franco-japonaise à Paris et Yerres.">
+    <meta name="twitter:image" content="https://assokiraku.fr/hero-minka.jpg">
+    <link rel="icon" type="image/x-icon" href="../favicon.ico">
+    <link rel="icon" type="image/png" sizes="32x32" href="../favicon-32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="../favicon-16.png">
+    <link rel="apple-touch-icon" href="../logo-kiraku-transparent.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700;900&display=swap" rel="stylesheet">
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        :root {
+            --navy: #1A3B61; --navy-dark: #142E4C; --red: #BC002D; --red-hover: #A00027;
+            --brown: #9C6B51; --brown-light: #B07D65; --grey-light: #F7F7F7;
+            --white: #FFFFFF; --text-dark: #2C2C2C; --text-muted: #6B7280;
+            --shadow-sm: 0 1px 3px rgba(0,0,0,0.08); --shadow-md: 0 4px 16px rgba(0,0,0,0.10);
+            --shadow-lg: 0 8px 32px rgba(0,0,0,0.12);
+            --radius: 8px; --radius-lg: 16px;
+            --transition: 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        html { scroll-behavior: smooth; font-size: 16px; }
+        body {
+            font-family: 'Lato', -apple-system, BlinkMacSystemFont, sans-serif;
+            color: var(--text-dark); background: var(--white);
+            line-height: 1.7; -webkit-font-smoothing: antialiased; overflow-x: hidden;
+        }
+        img { max-width: 100%; height: auto; display: block; }
+        a { text-decoration: none; color: inherit; transition: color var(--transition); }
+        .container { width: 100%; max-width: 1200px; margin: 0 auto; padding: 0 24px; }
+        h1, h2, h3, h4 { line-height: 1.2; }
+
+        /* BUTTONS */
+        .btn {
+            display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+            font-family: 'Lato', sans-serif; font-weight: 700; font-size: 0.95rem;
+            letter-spacing: 0.5px; padding: 14px 32px; border-radius: 50px;
+            border: 2px solid transparent; cursor: pointer;
+            transition: all var(--transition); text-align: center;
+        }
+        .btn-red { background: var(--red); color: var(--white); border-color: var(--red); }
+        .btn-red:hover { background: var(--red-hover); border-color: var(--red-hover); transform: translateY(-2px); box-shadow: 0 6px 20px rgba(188,0,45,0.3); }
+
+        /* HEADER */
+        .header {
+            position: fixed; top: 0; left: 0; right: 0; z-index: 1000;
+            background: var(--navy); box-shadow: 0 2px 12px rgba(0,0,0,0.2);
+        }
+        .header-inner { display: flex; align-items: center; justify-content: space-between; height: 72px; }
+        .logo { display: flex; align-items: center; gap: 12px; }
+        .logo img { height: 48px; width: auto; }
+        .logo-text { color: var(--white); font-size: 1.3rem; font-weight: 900; letter-spacing: 3px; }
+        .nav { display: flex; align-items: center; gap: 8px; }
+        .nav-link {
+            color: rgba(255,255,255,0.8); font-size: 0.9rem; font-weight: 600;
+            padding: 8px 18px; border-radius: 6px; transition: all var(--transition); letter-spacing: 0.3px;
+        }
+        .nav-link:hover { color: var(--white); background: rgba(255,255,255,0.08); }
+        .nav-link.active { color: var(--white); background: rgba(255,255,255,0.12); }
+        .nav .btn-red { padding: 10px 24px; font-size: 0.85rem; }
+        .mobile-toggle { display: none; background: none; border: none; cursor: pointer; padding: 8px; }
+        .mobile-toggle span { display: block; width: 24px; height: 2px; background: var(--white); margin: 6px 0; border-radius: 2px; }
+
+        /* PAGE HERO */
+        .page-hero {
+            padding-top: 72px; min-height: 40vh; display: flex; align-items: center;
+            position: relative; overflow: hidden; background: var(--navy);
+        }
+        .page-hero::after {
+            content: ''; position: absolute; inset: 0;
+            background: linear-gradient(135deg, rgba(20,46,76,0.95) 0%, rgba(26,59,97,0.85) 100%); z-index: 1;
+        }
+        .page-hero-bg { position: absolute; inset: 0; }
+        .page-hero-bg img { width: 100%; height: 100%; object-fit: cover; opacity: 0.2; }
+        .page-hero-inner { position: relative; z-index: 2; padding: 60px 0; text-align: center; width: 100%; }
+        .page-hero h1 {
+            font-size: clamp(2rem, 5vw, 3rem); font-weight: 900; line-height: 1.1;
+            margin-bottom: 16px; color: var(--white);
+        }
+        .page-hero p {
+            font-size: 1.1rem; font-weight: 300; line-height: 1.8;
+            color: rgba(255,255,255,0.75); max-width: 540px; margin: 0 auto;
+        }
+
+        /* FORM SECTION */
+        .form-section {
+            padding: 80px 0 100px;
+            background: var(--white);
+        }
+        .form-container {
+            max-width: 640px;
+            margin: 0 auto;
+            background: var(--white);
+            border-radius: var(--radius-lg);
+            box-shadow: var(--shadow-lg);
+            padding: 48px 40px;
+            border: 1px solid #ECECEC;
+        }
+        .form-container h2 {
+            font-size: 1.5rem;
+            font-weight: 900;
+            color: var(--navy);
+            margin-bottom: 8px;
+            text-align: center;
+        }
+        .form-container .form-subtitle {
+            font-size: 0.95rem;
+            color: var(--text-muted);
+            font-weight: 300;
+            text-align: center;
+            margin-bottom: 36px;
+            line-height: 1.6;
+        }
+        .form-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 16px;
+            margin-bottom: 20px;
+        }
+        .form-group {
+            margin-bottom: 20px;
+        }
+        .form-row .form-group {
+            margin-bottom: 0;
+        }
+        .form-group label {
+            display: block;
+            font-size: 0.8rem;
+            font-weight: 700;
+            letter-spacing: 0.5px;
+            text-transform: uppercase;
+            color: var(--navy);
+            margin-bottom: 6px;
+        }
+        .form-group input,
+        .form-group textarea {
+            width: 100%;
+            padding: 14px 16px;
+            font-family: 'Lato', sans-serif;
+            font-size: 0.95rem;
+            border: 2px solid #E5E7EB;
+            border-radius: var(--radius);
+            background: var(--white);
+            color: var(--text-dark);
+            transition: all var(--transition);
+            outline: none;
+        }
+        .form-group textarea {
+            resize: vertical;
+            min-height: 120px;
+            line-height: 1.6;
+        }
+        .form-group input::placeholder,
+        .form-group textarea::placeholder {
+            color: #B0B6BF;
+        }
+        .form-group input:focus,
+        .form-group textarea:focus {
+            border-color: var(--navy);
+            box-shadow: 0 0 0 3px rgba(26,59,97,0.1);
+        }
+        .form-group .error-msg {
+            font-size: 0.75rem;
+            color: var(--red);
+            margin-top: 4px;
+            display: none;
+        }
+        .form-group.has-error input,
+        .form-group.has-error textarea {
+            border-color: var(--red);
+        }
+        .form-group.has-error .error-msg {
+            display: block;
+        }
+        .char-counter {
+            font-size: 0.75rem;
+            color: var(--text-muted);
+            text-align: right;
+            margin-top: 4px;
+        }
+        .char-counter.warning { color: #E65100; }
+        .char-counter.limit { color: var(--red); font-weight: 700; }
+
+        /* Submit */
+        .form-submit-btn {
+            width: 100%;
+            margin-top: 12px;
+            padding: 16px 32px;
+            font-size: 1rem;
+        }
+        .form-submit-btn:disabled {
+            opacity: 0.6;
+            cursor: not-allowed;
+            transform: none !important;
+            box-shadow: none !important;
+        }
+
+        /* Success */
+        .form-success {
+            display: none;
+            text-align: center;
+            padding: 60px 20px;
+        }
+        .form-success .success-check {
+            width: 72px; height: 72px;
+            border-radius: 50%;
+            background: #E8F5E9;
+            display: flex; align-items: center; justify-content: center;
+            margin: 0 auto 24px;
+            font-size: 2rem;
+            color: #4CAF50;
+        }
+        .form-success h3 {
+            font-size: 1.4rem;
+            font-weight: 900;
+            color: var(--navy);
+            margin-bottom: 12px;
+        }
+        .form-success p {
+            font-size: 1rem;
+            color: var(--text-muted);
+            font-weight: 300;
+            line-height: 1.7;
+            max-width: 400px;
+            margin: 0 auto 28px;
+        }
+        .form-success .btn-back {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            color: var(--navy);
+            font-weight: 600;
+            font-size: 0.9rem;
+        }
+        .form-success .btn-back:hover {
+            color: var(--red);
+        }
+
+        /* CONTACT INFO */
+        .contact-info {
+            max-width: 640px;
+            margin: 40px auto 0;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 24px;
+        }
+        .contact-card {
+            background: var(--grey-light);
+            border-radius: var(--radius);
+            padding: 28px 24px;
+            text-align: center;
+        }
+        .contact-card svg {
+            width: 28px; height: 28px;
+            color: var(--navy);
+            margin-bottom: 12px;
+        }
+        .contact-card h3 {
+            font-size: 0.9rem;
+            font-weight: 700;
+            color: var(--navy);
+            margin-bottom: 8px;
+        }
+        .contact-card p {
+            font-size: 0.9rem;
+            color: var(--text-muted);
+            line-height: 1.6;
+        }
+        .contact-card a {
+            color: var(--red);
+            font-weight: 600;
+        }
+        .contact-card a:hover {
+            text-decoration: underline;
+        }
+
+        /* FOOTER */
+        .footer {
+            background: var(--navy-dark); color: rgba(255,255,255,0.6); padding: 64px 0 0;
+        }
+        .footer-grid {
+            display: grid; grid-template-columns: 1.5fr 1fr 1fr; gap: 48px;
+            padding-bottom: 48px; border-bottom: 1px solid rgba(255,255,255,0.08);
+        }
+        .footer-logo { display: flex; align-items: center; gap: 12px; margin-bottom: 20px; }
+        .footer-logo img { height: 40px; }
+        .footer-logo-text { color: var(--white); font-size: 1.2rem; font-weight: 900; letter-spacing: 3px; }
+        .footer h4 {
+            color: var(--white); font-size: 0.85rem; font-weight: 700;
+            letter-spacing: 2px; text-transform: uppercase; margin-bottom: 20px;
+        }
+        .footer-links { list-style: none; }
+        .footer-links li { margin-bottom: 10px; }
+        .footer-links a { color: rgba(255,255,255,0.5); font-size: 0.9rem; transition: color var(--transition); }
+        .footer-links a:hover { color: rgba(255,255,255,0.9); }
+        .social-links { display: flex; gap: 12px; margin-top: 24px; }
+        .social-link {
+            width: 40px; height: 40px; border-radius: 50%;
+            border: 1px solid rgba(255,255,255,0.15);
+            display: flex; align-items: center; justify-content: center;
+            transition: all var(--transition);
+        }
+        .social-link:hover { background: rgba(255,255,255,0.1); border-color: rgba(255,255,255,0.3); }
+        .social-link svg { width: 18px; height: 18px; }
+        .footer-bottom {
+            padding: 24px 0; display: flex; align-items: center; justify-content: space-between;
+            font-size: 0.8rem; color: rgba(255,255,255,0.4);
+        }
+        .footer-bottom-links { display: flex; gap: 24px; }
+        .footer-bottom-links a { font-size: 0.8rem; }
+        .footer-bottom-links a:hover { color: rgba(255,255,255,0.7); }
+
+        /* RESPONSIVE */
+        @media (max-width: 768px) {
+            .nav { display: none; }
+            .nav.active {
+                display: flex; flex-direction: column; position: fixed;
+                top: 72px; left: 0; right: 0; background: var(--navy);
+                padding: 24px; gap: 8px; box-shadow: 0 8px 24px rgba(0,0,0,0.3);
+                animation: slideDown 0.3s ease;
+            }
+            @keyframes slideDown { from { opacity: 0; transform: translateY(-10px); } to { opacity: 1; transform: translateY(0); } }
+            .nav.active .nav-link { padding: 14px 18px; font-size: 1rem; }
+            .nav.active .btn-red { margin-top: 8px; width: 100%; }
+            .mobile-toggle { display: block; }
+            .form-container { padding: 32px 24px; }
+            .form-row { grid-template-columns: 1fr; }
+            .contact-info { grid-template-columns: 1fr; }
+            .footer-grid { grid-template-columns: 1fr; gap: 40px; }
+            .footer-bottom { flex-direction: column; gap: 12px; text-align: center; }
+        }
+
+        /* ANIMATIONS */
+        .fade-in { opacity: 0; transform: translateY(30px); transition: opacity 0.7s ease, transform 0.7s ease; }
+        .fade-in.visible { opacity: 1; transform: translateY(0); }
+    </style>
+</head>
+<body>
+
+    <header class="header">
+        <div class="container header-inner">
+            <a href="/" class="logo">
+                <img src="../logo-kiraku-transparent.png" alt="KIRAKU Logo">
+                <span class="logo-text">KIRAKU</span>
+            </a>
+            <button class="mobile-toggle" id="mobileToggle" aria-label="Menu">
+                <span></span><span></span><span></span>
+            </button>
+            <nav class="nav" id="mainNav">
+                <a href="/" class="nav-link">Accueil</a>
+                <a href="/cours-ateliers/" class="nav-link">Cours & Ateliers</a>
+                <a href="/entreprise/" class="nav-link">Entreprise</a>
+                <a href="/#engagement" class="nav-link">Agir</a>
+                <a href="/contact/" class="nav-link active">Contact</a>
+                <a href="https://www.helloasso.com/associations/kiraku/formulaires/1" target="_blank" rel="noopener" class="btn btn-red">Faire un Don</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- HERO -->
+    <section class="page-hero">
+        <div class="page-hero-bg">
+            <img src="../cherry-blossoms-sensoji-temple-asakusa-tokyo-japan.jpg" alt="Temple Sensoji — Tokyo">
+        </div>
+        <div class="container">
+            <div class="page-hero-inner fade-in">
+                <h1>Nous contacter</h1>
+                <p>Une question, une demande d'inscription ou un projet de partenariat ? Écrivez-nous, nous vous répondrons rapidement.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- FORM SECTION -->
+    <section class="form-section">
+        <div class="container">
+            <div class="form-container fade-in">
+                <h2>Envoyez-nous un message</h2>
+                <p class="form-subtitle">Tous les champs marqués d'un * sont obligatoires.</p>
+
+                <form id="contactForm" action="https://formsubmit.co/contact@assokiraku.fr" method="POST" novalidate>
+                    <!-- FormSubmit config -->
+                    <input type="hidden" name="_subject" value="Nouveau message — Site KIRAKU">
+                    <input type="hidden" name="_captcha" value="false">
+                    <input type="hidden" name="_template" value="table">
+                    <input type="hidden" name="_next" value="https://assokiraku.fr/contact/?success=1">
+                    <input type="text" name="_honey" style="display:none">
+
+                    <div class="form-group">
+                        <label for="raison-sociale">Raison Sociale</label>
+                        <input type="text" id="raison-sociale" name="raison_sociale" placeholder="Nom de votre entreprise ou organisation (facultatif)">
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="nom">Nom *</label>
+                            <input type="text" id="nom" name="nom" placeholder="Votre nom" required>
+                            <div class="error-msg">Veuillez saisir votre nom</div>
+                        </div>
+                        <div class="form-group">
+                            <label for="prenom">Prénom *</label>
+                            <input type="text" id="prenom" name="prenom" placeholder="Votre prénom" required>
+                            <div class="error-msg">Veuillez saisir votre prénom</div>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email *</label>
+                        <input type="email" id="email" name="email" placeholder="votre@email.com" required>
+                        <div class="error-msg">Veuillez saisir un email valide</div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="telephone">Téléphone *</label>
+                        <input type="tel" id="telephone" name="telephone" placeholder="06 12 34 56 78" required>
+                        <div class="error-msg">Numéro de téléphone valide requis</div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Message *</label>
+                        <textarea id="message" name="message" placeholder="Décrivez votre demande, question ou projet…" maxlength="500" required></textarea>
+                        <div class="char-counter"><span id="charCount">0</span> / 500 caractères</div>
+                        <div class="error-msg">Veuillez saisir votre message</div>
+                    </div>
+
+                    <button type="submit" class="btn btn-red form-submit-btn">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2L11 13"/><path d="M22 2L15 22 11 13 2 9l20-7z"/></svg>
+                        Envoyer mon message
+                    </button>
+                </form>
+
+                <div class="form-success" id="formSuccess">
+                    <div class="success-check">&#10003;</div>
+                    <h3>Message envoyé !</h3>
+                    <p>Merci ! Votre message a bien été envoyé. Nous vous répondrons rapidement.</p>
+                    <a href="/" class="btn-back">&larr; Retour à l'accueil</a>
+                </div>
+            </div>
+
+            <!-- Contact Info Cards -->
+            <div class="contact-info fade-in">
+                <div class="contact-card">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                    <h3>Email</h3>
+                    <p><a href="mailto:contact@assokiraku.fr">contact@assokiraku.fr</a></p>
+                </div>
+                <div class="contact-card">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                    <h3>Adresses</h3>
+                    <p>75011 Paris<br>91330 Yerres</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <div class="footer-logo">
+                        <img src="../logo-kiraku-transparent.png" alt="KIRAKU">
+                        <span class="footer-logo-text">KIRAKU</span>
+                    </div>
+                    <p>Association Loi 1901 — Siège social à Yerres (91), France.</p>
+                    <div class="social-links">
+                        <a href="https://www.linkedin.com/company/kiraku-france" target="_blank" rel="noopener" class="social-link" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></a>
+                        <a href="https://www.instagram.com/kiraku_france?igsh=OTl6bXU3MTNtMjRz&utm_source=qr" target="_blank" rel="noopener" class="social-link" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a>
+                        <a href="https://www.facebook.com/people/Kiraku-Association-franco-japonaise/61574390782088/" target="_blank" rel="noopener" class="social-link" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+                    </div>
+                </div>
+                <div>
+                    <h4>Navigation</h4>
+                    <ul class="footer-links">
+                        <li><a href="/">Accueil</a></li>
+                        <li><a href="/cours-ateliers/">Cours & Ateliers</a></li>
+                        <li><a href="/entreprise/">Entreprise</a></li>
+                        <li><a href="/contact/">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Contact</h4>
+                    <ul class="footer-links">
+                        <li><a href="mailto:contact@assokiraku.fr">contact@assokiraku.fr</a></li>
+                        <li>75011 Paris &amp; 91330 Yerres</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <span>&copy; 2026 KIRAKU 喜楽 — Tous droits réservés</span>
+                <div class="footer-bottom-links">
+                    <a href="/mentions-legales/">Mentions légales</a>
+                    <a href="/politique-confidentialite/">Politique de confidentialité</a>
+                </div>
+            
+                <span style="font-size:0.75rem;color:rgba(255,255,255,0.35);margin-top:8px;display:block;">Créé par <a href="https://www.shorai-group.com" target="_blank" rel="noopener" style="color:rgba(255,255,255,0.5);text-decoration:underline;">shōrAI Consulting</a></span>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile toggle
+        var toggle = document.getElementById('mobileToggle');
+        var nav = document.getElementById('mainNav');
+        toggle.addEventListener('click', function() { nav.classList.toggle('active'); });
+        nav.querySelectorAll('.nav-link').forEach(function(l) { l.addEventListener('click', function() { nav.classList.remove('active'); }); });
+
+        // Fade-in
+        var obs = new IntersectionObserver(function(entries) {
+            entries.forEach(function(e) { if (e.isIntersecting) { e.target.classList.add('visible'); obs.unobserve(e.target); } });
+        }, { threshold: 0.15, rootMargin: '0px 0px -40px 0px' });
+        document.querySelectorAll('.fade-in').forEach(function(el) { obs.observe(el); });
+
+        // Pre-fill from URL parameter ?sujet=
+        var params = new URLSearchParams(window.location.search);
+        var sujetParam = params.get('sujet');
+        if (sujetParam) {
+            var msgField = document.getElementById('message');
+            msgField.value = 'Bonjour,\n\nJe souhaite m\'inscrire au cours/atelier : ' + sujetParam + '.\n\nMerci de me communiquer les prochaines dates et modalités.';
+            document.getElementById('charCount').textContent = msgField.value.length;
+        }
+
+        // Character counter
+        var messageField = document.getElementById('message');
+        var charCount = document.getElementById('charCount');
+        var counterEl = charCount.parentElement;
+
+        messageField.addEventListener('input', function() {
+            var len = this.value.length;
+            charCount.textContent = len;
+            counterEl.classList.remove('warning', 'limit');
+            if (len >= 500) {
+                counterEl.classList.add('limit');
+            } else if (len >= 450) {
+                counterEl.classList.add('warning');
+            }
+        });
+
+        // Check if returning from successful FormSubmit submission
+        if (window.location.search.indexOf('success=1') > -1) {
+            var formEl = document.getElementById('contactForm');
+            var successEl = document.getElementById('formSuccess');
+            var subtitleEl = document.querySelector('.form-subtitle');
+            if (formEl) formEl.style.display = 'none';
+            if (subtitleEl) subtitleEl.style.display = 'none';
+            if (successEl) successEl.style.display = 'block';
+            if (window.history.replaceState) {
+                window.history.replaceState({}, '', window.location.pathname);
+            }
+        }
+
+        // Form validation (client-side, before FormSubmit POST)
+        var form = document.getElementById('contactForm');
+
+        form.addEventListener('submit', function(e) {
+            var valid = true;
+
+            // Reset errors
+            form.querySelectorAll('.form-group').forEach(function(g) { g.classList.remove('has-error'); });
+
+            // Required text fields
+            ['nom', 'prenom'].forEach(function(id) {
+                var inp = document.getElementById(id);
+                if (!inp.value.trim()) {
+                    inp.closest('.form-group').classList.add('has-error');
+                    valid = false;
+                }
+            });
+
+            // Email
+            var em = document.getElementById('email');
+            if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(em.value.trim())) {
+                em.closest('.form-group').classList.add('has-error');
+                valid = false;
+            }
+
+            // Phone
+            var ph = document.getElementById('telephone');
+            var phClean = ph.value.replace(/[\s.\-]/g, '');
+            if (!/^(?:(?:\+33|0033|0)\d{9})$/.test(phClean) && phClean.length < 10) {
+                ph.closest('.form-group').classList.add('has-error');
+                valid = false;
+            }
+
+            // Message
+            var msg = document.getElementById('message');
+            if (!msg.value.trim()) {
+                msg.closest('.form-group').classList.add('has-error');
+                valid = false;
+            }
+
+            if (!valid) {
+                e.preventDefault();
+                var firstError = form.querySelector('.has-error');
+                if (firstError) firstError.scrollIntoView({ behavior: 'smooth', block: 'center' });
+            }
+            // If valid, form submits normally to FormSubmit.co
+        });
+    </script>
+</body>
+</html>
